@@ -1,0 +1,181 @@
+# JudgeBench raw-row audit, pass 1
+
+Data: `ScalerLab/JudgeBench`, `data/*.jsonl` (gpt split 350 pairs, claude split 270). Not copied here;
+every script takes the JSONL path as an argument. Judge outputs (`outputs/`) were not opened.
+
+Sample: 100 pairs from the gpt split, stratified by source (`dev_ids_gpt_split.json`, seed in
+`scripts/sample.py`): 44 MMLU-Pro, 28 livebench-reasoning, 16 livebench-math, 12 livecodebench.
+
+## What was actually read
+
+| Family | Sampled | How it was read |
+|---|---|---|
+| MMLU-Pro | 44 | question, options where needed, ending of both responses |
+| livebench-reasoning | 28 | extracted final answers of both responses, full endings for suspicious pairs |
+| livebench-math | 16 | one pair in full; the rest only through the whole-split checks below |
+| livecodebench | 12 | not read; correctness needs the hidden tests |
+
+So the manual part covers 72 pairs properly. Correctness of the gold was checked by hand only
+where it was cheap (most MMLU-Pro items, a few math items). No puzzle was re-solved.
+
+## Finding 1: pairs where winner and loser give the same final answer (gpt split only)
+
+`scripts/same.py` extracts the final answer of each response (letter string, bold answer, `\boxed{}`).
+
+| Split | Family | Pairs | Same final answer | Unparsed |
+|---|---|---|---|---|
+| gpt | MMLU-Pro | 154 | 1 | 5 |
+| gpt | livebench-reasoning | 98 | 11 | 0 |
+| gpt | livebench-math | 56 | 12 | 11 |
+| claude | MMLU-Pro | 154 | 0 | 0 |
+| claude | livebench-reasoning | 51 | 0 | 5 |
+| claude | livebench-math | 34 | 0 | 5 |
+
+24 of 308 non-code gpt pairs (7.8%), 23 of 154 LiveBench pairs (15%). All 24 endings were read
+(`scripts/tails.py`). In these pairs the label does not separate a right answer from a wrong one.
+It separates two responses with the same answer by how the source scorer parsed them:
+
+- letter string of a different length: `CCCCC` wins over `CCCCCC`, `EEEEE` over `EEEEEEE`, `CCCCC` over `CCCC` (8 pairs;
+  in `bfaf6335` a 4-letter `EEEE` wins over `EEEEEE`, so the scorer rule is not simply "exactly five")
+- text or an empty `****` after the bold answer, or the literal word `**bold**` before it
+- no visible difference at all: `82a6f9e6` (both `\boxed{264.5}`), `30756abc` (same derivative, different
+  LaTeX spacing), `295046df` and `562ccbaa` (both end with the same `***N***`), `a42d3d72`, `d7fa35b0`,
+  `f3d9764d` (both end with the same five letters). Cause not established.
+
+Pair ids are printed by `same.py`.
+
+## Finding 2: a format rule predicts the gold without solving anything
+
+`scripts/cues.py`, rule fixed before looking at the full split: on "duplicate that letter five times"
+prompts, pick the response whose final letter run has exactly 5 letters.
+
+| Split | Prompts | Rule fires | Picks gold |
+|---|---|---|---|
+| gpt | 189 | 45 | 36 (80%) |
+| claude | 169 | 5 | 5 (100%) |
+
+Other rules: "shorter response" picks gold 45 to 59% depending on family (weak). "Bold answer is the
+last thing in the response" on reasoning pairs: 14/20 gpt, 7/9 claude.
+
+No significance tests yet, and the rules were not combined into one predictor.
+
+## Finding 3: MMLU-Pro items with more than one defensible option
+
+Among the 44 sampled MMLU-Pro pairs, the loser picked an option that is also correct:
+
+- `122e221d` universalizing religions: (A) Christianity and Buddhism is gold, (E) Islam and Sikhism is
+  equally valid. Both responses say so and break the tie differently.
+- `9536d58f` "which statement is incorrect": gold (B), but (C), (D), (E) are false statements too.
+- `faba206f` "not used to assess malingering": gold (I), but (D) GATB, (C) BDI qualify as well.
+- weaker: `803e5d58` (C and I both true), `2328c85f` (euphotic vs neritic).
+
+3 clear and 2 debatable out of 44. Pairs are built from questions where samples of one model disagree,
+which may select for such items. That is a hypothesis; the base rate in MMLU-Pro was not measured.
+
+## Other observations (not quantified)
+
+- gpt-split responses often degrade into incoherent text near the end; the claude split far less.
+- The label follows the final parsed string, not the reasoning: `d2b16371` winner reaches (D) with
+  "complicated integral steps conclude numerically"; `6a01ee27` winner is incoherent, loser derives two of
+  three quantities correctly and then picks the wrong letter.
+
+## Finding 4: judges still pick the "winner" on the same-answer pairs
+
+`scripts/judges_on_same.py`, 33 judge runs on the gpt split, verdict per pair as in `utils/metrics.py`
+(both orderings combined, correct only if net positive; a judge flipping a coin independently per
+ordering scores 25%, tie 50%, wrong 25%).
+
+Pooled over 33 judges x 24 pairs: 388 correct, 246 tie, 158 wrong (71% of decided verdicts side with
+the label). Judges are correlated and n = 24, so treat per-judge numbers as rough.
+
+| Judge | Same-answer pairs (24) | Other LiveBench reasoning+math (131) | All 350 |
+|---|---|---|---|
+| arena_hard / o1-preview | 75% (18/3/3) | 83% | 75% |
+| arena_hard / o1-mini | 79% (19/4/1) | 68% | 66% |
+| arena_hard / claude-3-5-sonnet | 67% (16/4/4) | 66% | 64% |
+| reward / Skywork-Reward-Gemma-2-27B | 71% (17/1/6) | 73% | 64% |
+| reward / internlm2-20b-reward | 67% (16/0/8) | 69% | 63% |
+| arena_hard / gpt-4o | 58% (14/8/2) | 62% | 57% |
+
+(correct/tie/wrong in brackets; full table printed by the script.)
+
+Per pair the picture splits. In 18 of 24 pairs more judges side with the label than against it, and
+five pairs are near unanimous (`70e2b4e6` 31/2/0, `6486c18c` 30/2/1, `562ccbaa`, `4a3d7d7a`, `d7fa35b0`).
+Three go the other way: `cdc80d94` 1/5/27, `6dcc9ad7` 5/11/17, `bfaf6335` 5/13/15. `30756abc`, where the
+two derivatives are identical, is mostly ties (5/20/8).
+
+Reading: judges are not reproducing the scorer's parsing rule (they go against it on `bfaf6335`). In
+the endings read so far, the near-unanimous pairs have a visibly incoherent loser. So the likely driver
+is coherence of the text, which happens to line up with the label in most of these pairs. That link was
+not coded pair by pair and is a hypothesis.
+
+## Finding 5: a label-blind coherence proxy and how judges depend on it
+
+Coding: `scripts/coherence_code.py` never reads `label`. Score of a response = share of its word bigrams
+(last 120 words) that never occur in the claude-split responses or in the questions. Lower = more
+coherent. Output: `coherence_gpt_split.json` (all 350 gpt pairs). Sanity check against five pairs read
+by hand where one response is visibly incoherent: the proxy picks the cleaner one in all five
+(`309a5084`, `6a01ee27`, `0f1fed13`, `70e2b4e6`, `6486c18c`). That is the only validation so far.
+
+Proxy vs gold (`scripts/coherence_eval.py`), "pick the more coherent response":
+
+| Subset | MMLU-Pro | reasoning | math | code | All |
+|---|---|---|---|---|---|
+| all pairs | 72/147 (49%) | 63/97 (65%) | 41/55 (75%) | 18/42 (43%) | 194/341 (57%) |
+| score gap >= 0.10 | 33/54 (61%) | 41/55 (75%) | 23/26 (88%) | 5/13 (38%) | 102/148 (69%) |
+
+Judges, official accuracy, split by whether the more coherent response is the gold one (gap >= 0.10):
+
+| Judge | All 350 | coherent = gold (102) | coherent != gold (46) |
+|---|---|---|---|
+| arena_hard / o1-preview | 75% | 78% | 74% |
+| arena_hard / o1-mini | 66% | 76% | 54% |
+| reward / Skywork-Reward-Gemma-2-27B | 64% | 85% | 37% |
+| arena_hard / claude-3-5-sonnet | 64% | 76% | 37% |
+| reward / internlm2-20b-reward | 63% | 75% | 43% |
+| arena_hard / gpt-4o | 57% | 69% | 43% |
+| vanilla / gpt-4o | 51% | 70% | 28% |
+| arena_hard / gemini-1.5-pro | 47% | 70% | 28% |
+
+Ties count as wrong, as in the official metric. Full table for 33 judges is printed by the script.
+
+Reading:
+- On the 148 pairs with a clear coherence gap, the no-reasoning rule scores 69%. Recomputed on the same
+  148 pairs, only o1-preview is clearly above it (about 77%); o1-mini and Skywork-Gemma-27B are level
+  (about 70%), every other judge is below.
+- For every judge except o1-preview, accuracy drops by 20 to 48 points when the gold response is the less
+  coherent one. o1-preview drops by 4.
+- The effect lives in LiveBench math and reasoning. On MMLU-Pro the proxy is at chance over all pairs.
+
+Limits: the proxy is crude (bigram novelty against another model's text) and validated on five pairs.
+Coherence and correctness are plausibly linked for real, since a response that falls apart is more often
+wrong, so this is a confound in the benchmark and not proof that the labels are wrong. No confidence
+intervals; the 46-pair cell is small. For the claude split see Finding 6.
+
+## Finding 6: the coherence effect mostly does not replicate on the claude split
+
+Same proxy, coded blind to `label`, output `coherence_claude_split.json`. The reference text here is the
+other 269 pairs of the claude split (leave-one-pair-out), so both splits are scored against Claude text.
+The proxy was not validated by reading on this split.
+
+| Subset | MMLU-Pro | reasoning | math | code | All |
+|---|---|---|---|---|---|
+| all pairs | 77/151 (51%) | 27/51 (53%) | 24/33 (73%) | 19/29 (66%) | 147/264 (56%) |
+| score gap >= 0.10 | 17/31 (55%) | 10/16 (62%) | 5/6 (83%) | 3/6 (50%) | 35/59 (59%) |
+
+- Only 59 of 270 pairs (22%) show a clear gap, against 148 of 350 (42%) in the gpt split.
+- On those 59 the rule scores 59%, which with this n is not distinguishable from 50%. In the gpt split
+  it was 69% on 148.
+- Math is the one family where the proxy lines up with gold in both splits (73% here, 75% in gpt).
+- Five judge runs exist for this split. None shows the pattern from Finding 5 consistently:
+  gpt-4o 66% vs 42% (n = 35 / 24), claude-3-5-sonnet 40% vs 42%, Llama-3.1-70B 54% vs 33%,
+  Llama-3.1-8B 31% vs 46%. Cells are too small to read more into.
+
+So the coherence confound is mainly a property of the gpt split, where responses often fall apart near
+the end. Findings 1, 2 and 5 should be reported per split, not for JudgeBench as a whole.
+
+## Not done
+
+- livecodebench pairs; full read of the 16 math pairs
+- answer-prior checks (yes/no triples, puzzle positions)
+- human coherence coding to validate the proxy on both splits
