@@ -1,4 +1,47 @@
-# JudgeBench raw-row audit, pass 1
+# JudgeBench raw-row audit
+
+## Summary
+
+The findings below are in the order the work was done, so some early statements are revised by later
+ones. This section is the current state.
+
+Question: does a cheap property of a pair predict the gold label without the reasoning the benchmark is
+meant to require?
+
+Confirmed:
+- 32 of the 308 non-code pairs in the gpt-4o split contain two correct responses: 31 of 154 LiveBench
+  pairs (20%) and 1 of 154 MMLU-Pro pairs. Checked against the LiveBench and MMLU-Pro answer keys, with
+  LiveBench's own scorers. The response labelled worse is always the one that turns out correct; no label
+  is reversed. (Findings 1, 8, 9, 10)
+- The claude-3-5-sonnet split has none: 239 of 239 non-code pairs are one correct, one incorrect under
+  the same keys and scorers. (Findings 9, 10)
+- On the 24 same-answer pairs judges still pick the labelled winner far more often than the loser (388
+  against 158 pooled over 33 judges, with 246 ties), so they respond to something other than the answer.
+  (Finding 4)
+- In the gpt split a label-blind coherence proxy picks the gold in 57% of pairs and 69% where the gap is
+  clear, and most judges lose 20 to 48 points when the more coherent response is not the gold. (Finding 5)
+- The judge ranking does not change when these pairs are removed or the coherence confound is balanced
+  (Spearman 1.00, and 0.95 under the strictest variant). Ranks 2 to 9 are not separable in any variant.
+  (Finding 7, repeated in Finding 9)
+
+Rejected:
+- That the published ranking is an artifact of these defects. It is not. (Finding 7)
+- That the same-answer labels come from how the LiveBench scorer parsed the text. The scorer accepts both
+  responses. (Finding 1 as first written, corrected by Finding 8)
+- That the coherence effect is general. It mostly does not replicate on the claude split. (Finding 6)
+
+Narrower observations:
+- An "exactly five letters" rule fires on 45 of 189 gpt-split prompts that ask for a letter string and
+  picks the gold in 36 of them. (Finding 2)
+- A few MMLU-Pro items have more than one defensible option; this concerns the key, not the labels.
+  (Finding 3)
+
+Not known:
+- How correctness was assigned to the gpt-4o responses. The pattern fits a stricter format check than
+  LiveBench's, applied to that split only, but this is a guess.
+- Whether coding pairs have the same defect. They were not checked; that needs the test cases.
+
+# Pass 1: reading 100 raw pairs
 
 Data: `ScalerLab/JudgeBench`, `data/*.jsonl` (gpt split 350 pairs, claude split 270). Not copied here;
 every script takes the JSONL path as an argument. Judge outputs (`outputs/`) were not opened.
