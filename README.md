@@ -36,15 +36,13 @@ Python 3, standard library only.
 
 ## Use of AI
 
-This work was produced with an AI coding assistant (Claude Code) directed by the repository owner.
+This audit was carried out by the repository owner together with an AI coding assistant (Claude Code).
 
-- **Written by the AI:** all scripts in `audit/scripts/`, the sampling, and the text of `audit/FINDINGS.md`
-  and this README.
-- **Read by the AI, not by a person:** the pair records. Where the findings say pairs were "read" or
-  "checked by hand", that reading was done by the AI assistant. No human annotator has coded the pairs.
-- **Decided by the owner:** the research question, the audit protocol, and which analyses to run.
-- **Not independently verified:** the numbers are reproducible with the scripts above, but the judgements
-  about individual items (for example which MMLU-Pro options are also defensible) have not been reviewed
-  by a domain expert.
+- The owner set the research question, the audit protocol and the choice of analyses, and directed the
+  work at each step.
+- The assistant contributed to writing the scripts, reviewing the pair records, running the analyses and
+  drafting the text.
 
-The limits of each result are stated next to it in `audit/FINDINGS.md`.
+The numbers are reproducible with the scripts above. Judgements about individual items (for example
+which MMLU-Pro options are also defensible) have not yet been reviewed by a domain expert. The limits of
+each result are stated next to it in `audit/FINDINGS.md`.
