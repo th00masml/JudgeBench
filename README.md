@@ -58,6 +58,12 @@ python3 audit/scripts/livebench_key_check.py "$D/dataset=judgebench,response_mod
     audit/livebench_key.json livebench-src
 ```
 
+Finding 10 does the same for MMLU-Pro pairs, with the key from `TIGER-Lab/MMLU-Pro` and no dependencies:
+
+```bash
+python3 audit/scripts/mmlu_key_check.py "$D/dataset=judgebench,response_model=gpt-4o-2024-05-13.jsonl" audit/mmlu_pro_key.json
+```
+
 ## Use of AI
 
 This audit was carried out by the repository owner together with an AI coding assistant (Claude Code).

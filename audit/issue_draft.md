@@ -36,6 +36,8 @@ where the key has `\frac{96}{5}`.
 
 **Notes**
 
+- The same check on MMLU-Pro pairs with the `TIGER-Lab/MMLU-Pro` key finds one such pair in the gpt-4o
+  split, `70bf4c34` (both answer C, the key is C, `CCCCC` vs `CCCC`), and none in the claude split.
 - In every case it is the response labelled as worse that turns out correct. No pair has the label reversed.
 - Four further pairs (`1a7444f1`, `8f578704`, `e49c100d`, `d9d2249e`) are valid but their winner is
   rejected by the LiveBench scorer on format, so the grading used for JudgeBench was not this scorer.

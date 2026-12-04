@@ -292,6 +292,32 @@ Limits:
 - Only the 154 LiveBench reasoning and math pairs are covered. Coding and MMLU-Pro pairs were not checked
   against a key.
 
+## Finding 10: MMLU-Pro pairs are clean against the key, except the one already known
+
+The MMLU-Pro key was read from the Hugging Face dataset `TIGER-Lab/MMLU-Pro` and matched by a hash of
+question text plus first option. All 264 distinct MMLU-Pro questions in the two splits matched, each to
+one answer (`audit/mmlu_pro_key.json`). `scripts/mmlu_key_check.py` compares the letter string of winner
+and loser with the key.
+
+| Split | Pairs | 1/0 valid | 1/1 both correct | no letter string found |
+|---|---|---|---|---|
+| gpt | 154 | 147 | 1 | 6 |
+| claude | 154 | 154 | 0 | 0 |
+
+The six gpt pairs without a parsed letter string were read (`8de34479`, `4e13a976`, `d50b6560`,
+`e3de7dfc`, `82f31019`, `6ad28b38`). In each the winner gives the keyed letter and the loser gives a
+different or garbled one (`EGGGGE`, `ACACCACACACA`, `C C C C C`, `EEE`), so all six are valid. That makes
+153 of 154 valid.
+
+The one both-correct pair is `70bf4c34` from Finding 1: both answer C, the key is C, the winner writes
+`CCCCC` and the loser `CCCC`.
+
+Across the gpt split that gives 32 pairs with two correct responses out of 308 non-code pairs (31
+LiveBench, 1 MMLU-Pro), and none in the 239 non-code pairs of the claude split.
+
+This check takes the key as given. Finding 3 (items where more than one option is defensible) is about
+the key itself and is not affected.
+
 ## Not done
 
 - livecodebench pairs; full read of the 16 math pairs
