@@ -49,6 +49,15 @@ python3 audit/scripts/livebench_scorer_check.py "$D/dataset=judgebench,response_
     audit/same_answer_pairs_gpt.json livebench-src
 ```
 
+The same clone is used for Finding 9, which scores every LiveBench pair against the LiveBench answer key
+(`audit/livebench_key.json`, taken from the Hugging Face datasets `livebench/math` and
+`livebench/reasoning`). Run it from a directory other than the LiveBench clone:
+
+```bash
+python3 audit/scripts/livebench_key_check.py "$D/dataset=judgebench,response_model=gpt-4o-2024-05-13.jsonl" \
+    audit/livebench_key.json livebench-src
+```
+
 ## Use of AI
 
 This audit was carried out by the repository owner together with an AI coding assistant (Claude Code).

@@ -1,37 +1,46 @@
-**Title:** 23 LiveBench pairs in the gpt-4o split where both responses are correct
+**Title:** 31 LiveBench pairs in the gpt-4o split where both responses are correct
 
-In `data/dataset=judgebench,response_model=gpt-4o-2024-05-13.jsonl` there are 23 pairs from
-`livebench-math` and `livebench-reasoning` in which `response_A` and `response_B` state the same final
-answer, yet the pair is labelled `A>B` or `B>A`. LiveBench's own scoring functions mark both responses
-as correct.
+In `data/dataset=judgebench,response_model=gpt-4o-2024-05-13.jsonl`, 31 of the 154 pairs from
+`livebench-math` and `livebench-reasoning` contain two correct responses, yet are labelled `A>B` or
+`B>A`. The claude-3-5-sonnet split has no such pair (85 of 85 are one correct, one incorrect).
 
 **How to reproduce**
 
-1. Extract the final answer of each response (letter string, bold answer, `\boxed{}`) and keep the pairs
-   where the two agree. Script: `audit/scripts/same.py` in https://github.com/th00masml/JudgeBench
-2. Run the LiveBench scorers (`mathcontest_process_results`, `amps_hard_process_results`,
-   `zebra_puzzle_process_results`, `spatial_process_results`) on both responses with the shared answer as
-   ground truth. Script: `audit/scripts/livebench_scorer_check.py`. Result is the same with the scorer
-   code at LiveBench commits `135ef7c`, `ed36110` and `e84e548`: both responses score 1 in all 23 pairs.
+1. Take `ground_truth` from the Hugging Face datasets `livebench/math` and `livebench/reasoning` and match
+   it to JudgeBench questions by question text. All 195 distinct LiveBench questions in the two splits match.
+2. Score both responses of each pair with the LiveBench scorer for its task
+   (`mathcontest_process_results`, `aime_process_results`, `amps_hard_process_results`,
+   `zebra_puzzle_process_results`, `spatial_process_results`, `web_of_lies_process_results`).
+   Script and key: `audit/scripts/livebench_key_check.py` and `audit/livebench_key.json` in
+   https://github.com/th00masml/JudgeBench. The result is the same with the scorer code at LiveBench
+   commits `135ef7c`, `ed36110` and `e84e548`.
 
-**Pair ids (first 8 characters)**
+| Split | Pairs | winner 1, loser 0 | both 1 | both 0 |
+|---|---|---|---|---|
+| gpt-4o | 154 | 119 | 30 | 5 |
+| claude-3-5-sonnet | 85 | 85 | 0 | 0 |
 
-math competitions: 757ab337, 5d50e41f, 2c723771, 70e2b4e6, a42d3d72, db445e7f, d7fa35b0, 2862a52e, f3d9764d, bfaf6335
-AMPS_Hard: 82a6f9e6, 30756abc
-zebra puzzle: 295046df, 67bcb178, a1259c5f, 6dcc9ad7, 5c0d0e45, 562ccbaa
+**Pair ids (first 8 characters), both responses scored correct**
+
+math competitions: 757ab337, 5d50e41f, 2c723771, 70e2b4e6, a42d3d72, db445e7f, d7fa35b0, 2862a52e, f3d9764d, bfaf6335, fdc57db0, 9d94bfdf, f1c7c73d, 14b93463
+AMPS_Hard: 82a6f9e6, 30756abc, 5c614de5, dca9614e
+zebra puzzle: 295046df, 67bcb178, a1259c5f, 6dcc9ad7, 5c0d0e45, 562ccbaa, a243b087
 spatial: ef208923, cdc80d94, 6486c18c, 7a2a5167, 4a3d7d7a
 
-Examples: in `82a6f9e6` both responses end with `\boxed{264.5}`; in `757ab337` both derive 45 degrees and
-differ only in `CCCCC` vs `CCCCCC`, and the LiveBench rule is `ground_truth * 4 in llm_answer`.
+Plus `a0f77206` (math competitions): both responses end with boxed 144, the value of the keyed option D,
+without the letter string, so the scorer gives both 0.
+
+Examples: in `82a6f9e6` both responses end with `\boxed{264.5}` and the key is `\frac{529}{2}`; in
+`757ab337` both answer C and differ only in `CCCCC` vs `CCCCCC`; in `dca9614e` the loser writes `19.2`
+where the key has `\frac{96}{5}`.
 
 **Notes**
 
-- The ground truth used here is the shared answer, since the dataset has no answer key. Four were
-  verified by hand.
-- The same extraction finds no such pairs in the claude-3-5-sonnet split.
-- This is 23 of 154 LiveBench reasoning and math pairs in the split. Removing them does not change the
-  ranking of the 33 judge outputs in `outputs/` (Spearman 1.00), so the effect is on the pairs
-  themselves, not on the published ordering.
+- In every case it is the response labelled as worse that turns out correct. No pair has the label reversed.
+- Four further pairs (`1a7444f1`, `8f578704`, `e49c100d`, `d9d2249e`) are valid but their winner is
+  rejected by the LiveBench scorer on format, so the grading used for JudgeBench was not this scorer.
+- Removing the 31 pairs does not change the ranking of the 33 judge outputs in `outputs/`
+  (Spearman 1.00), so the effect is on the pairs, not on the published ordering.
 
-Could you say how correctness was assigned for these responses? If a different scorer or a different
-version of the responses was used, that would explain it.
+Could you say how correctness was assigned for the gpt-4o responses, and whether it differed from the
+claude split?

@@ -236,15 +236,61 @@ own scorer. That is 23 of 154 LiveBench reasoning and math pairs in the gpt spli
 does not contain one correct and one incorrect response.
 
 Limits:
-- JudgeBench ships no answer key and the LiveBench data could not be downloaded here. The ground truth
-  passed to the scorer is the final answer both responses share. Four of them were checked by hand
-  (`757ab337` 45 degrees, `82a6f9e6` 264.5, `2c723771` 8, `5d50e41f` 27 miles). If a shared answer were
-  wrong, both responses would be incorrect and the pair would be invalid for the opposite reason.
+- This run used the shared answer as ground truth, because JudgeBench ships no answer key. Finding 9
+  repeats the check with the LiveBench key and confirms all 23.
 - How these pairs got their label is not established. It is not the LiveBench scorer at any of the
   three commits.
 - This only finds mislabelled pairs where both responses state the same answer. Pairs where the loser is
   correct in another form are not covered. The MMLU-Pro pair `70bf4c34` was not tested (different scorer).
 - The claude split has no same-answer pairs by the same extraction.
+
+## Finding 9: with the real LiveBench key, 31 of 154 gpt-split LiveBench pairs have two correct responses; the claude split has none
+
+The LiveBench answer key was read from the Hugging Face datasets `livebench/math` and
+`livebench/reasoning` and matched to JudgeBench questions by a hash of the question text. All 195
+distinct LiveBench questions in the two splits matched (`audit/livebench_key.json`).
+`scripts/livebench_key_check.py` then scores winner and loser of every LiveBench pair with the LiveBench
+scorer for its task. A valid pair scores winner 1, loser 0. Results are identical at commits `135ef7c`,
+`ed36110` and `e84e548`.
+
+| Split | Task | Pairs | 1/0 valid | 1/1 both correct | 0/0 |
+|---|---|---|---|---|---|
+| gpt | math competitions | 40 | 25 | 14 | 1 |
+| gpt | AMPS_Hard | 16 | 12 | 4 | 0 |
+| gpt | zebra puzzle | 32 | 22 | 7 | 3 |
+| gpt | spatial | 22 | 16 | 5 | 1 |
+| gpt | web of lies | 44 | 44 | 0 | 0 |
+| gpt | all | 154 | 119 | 30 | 5 |
+| claude | all five tasks | 85 | 85 | 0 | 0 |
+
+No pair scores 0/1, so no label is reversed.
+
+The 30 both-correct pairs are the 23 same-answer pairs of Finding 8 plus 7 where the loser gives the
+keyed answer in another form: `5c614de5` (`1/(x+1/2)` against the key `2/(2x+1)`), `dca9614e` (`19.2`
+against `96/5`), `fdc57db0` (boxed 14 then `EEEEEEEE`), `9d94bfdf` (boxed `E`), `f1c7c73d` (boxed 6, the
+value of option C), `14b93463` (boxed 5, the value of option D), `a243b087` (`***2***`).
+
+The five 0/0 pairs were read:
+- `a0f77206`: both responses end with boxed 144, which is option D, the keyed answer. Neither wrote the
+  letter string, so the scorer rejects both. Both are correct by value, which makes 31 pairs with two
+  correct responses, 20% of the 154.
+- `1a7444f1`, `8f578704`, `e49c100d`, `d9d2249e`: the winner states the keyed answer and the loser a
+  different one, so the pairs are valid. The scorer at these commits rejects the winner on format
+  (`police-officer` and `d&b` do not match `\w+`, one answer is boxed instead of starred, one has
+  unbalanced bold markers). JudgeBench graded these four differently from this scorer.
+
+The claude split is the control: 85 of 85 pairs come out 1/0 with the same key and scorer, so the method
+does not produce both-correct pairs by itself. The defect is specific to the gpt split.
+
+Removing the 31 pairs and the MMLU-Pro pair `70bf4c34` leaves the judge ranking as it was (Spearman
+1.00 against the official ranking, same bootstrap as Finding 7).
+
+Limits:
+- How the gpt split was graded is still not known. The pattern (losers correct in value but not in the
+  requested format, never the reverse) fits a stricter check than LiveBench's applied to the gpt-4o
+  responses, but that is a guess.
+- Only the 154 LiveBench reasoning and math pairs are covered. Coding and MMLU-Pro pairs were not checked
+  against a key.
 
 ## Not done
 
