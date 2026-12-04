@@ -40,7 +40,14 @@ python3 audit/scripts/coherence_eval.py "$D/dataset=judgebench,response_model=cl
     audit/coherence_claude_split.json upstream/outputs
 ```
 
-Python 3, standard library only.
+Python 3, standard library only, except the scorer check for Finding 8, which needs a clone of
+`LiveBench/LiveBench` with history plus `sympy` and `antlr4-python3-runtime==4.11`:
+
+```bash
+git clone https://github.com/LiveBench/LiveBench livebench-src
+python3 audit/scripts/livebench_scorer_check.py "$D/dataset=judgebench,response_model=gpt-4o-2024-05-13.jsonl" \
+    audit/same_answer_pairs_gpt.json livebench-src
+```
 
 ## Use of AI
 

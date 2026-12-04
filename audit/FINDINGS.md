@@ -33,7 +33,9 @@ where it was cheap (most MMLU-Pro items, a few math items). No puzzle was re-sol
 
 24 of 308 non-code gpt pairs (7.8%), 23 of 154 LiveBench pairs (15%). All 24 endings were read
 (`scripts/tails.py`). In these pairs the label does not separate a right answer from a wrong one.
-It separates two responses with the same answer by how the source scorer parsed them:
+The first reading was that the source scorer parsed the two responses differently. Finding 8 tests
+that and rejects it: LiveBench's own scorer accepts both responses in all 23 LiveBench pairs. What
+differs on the surface between winner and loser:
 
 - letter string of a different length: `CCCCC` wins over `CCCCCC`, `EEEEE` over `EEEEEEE`, `CCCCC` over `CCCC` (8 pairs;
   in `bfaf6335` a 4-letter `EEEE` wins over `EEEEEE`, so the scorer rule is not simply "exactly five")
@@ -211,6 +213,38 @@ V3 0.95 [0.86, 0.96].
 So the claim that survives is narrower than "the leaderboard is an artifact". On the gpt split, part
 of the accuracy of most judges is credit for preferring the cleaner text, and the 24 same-answer pairs
 carry no correctness signal, but neither changes which judge looks better.
+
+## Finding 8: LiveBench's own scorer marks both responses correct in all 23 same-answer pairs
+
+`scripts/livebench_scorer_check.py` runs the LiveBench scoring functions (math competitions, AMPS_Hard,
+zebra puzzle, spatial) on winner and loser of each same-answer LiveBench pair, using the scorer code
+at three commits of `LiveBench/LiveBench`: `135ef7c` (2024-07-29, release 2), `ed36110` (2024-08-17),
+`e84e548` (2024-10-21). The spatial task only exists from release 2, so earlier scorers do not apply.
+
+| Task | Pairs | Winner scored correct | Loser scored correct |
+|---|---|---|---|
+| math competitions (letter string) | 10 | 10 | 10 |
+| AMPS_Hard (`\boxed{}`) | 2 | 2 | 2 |
+| zebra puzzle | 6 | 6 | 6 |
+| spatial | 5 | 5 | 5 |
+
+Identical at all three commits. The letter-string rule is `ground_truth * 4 in llm_answer`, so `CCCC`,
+`CCCCC` and `CCCCCC` all pass; string length cannot be what separated winner from loser.
+
+So in these 23 pairs the response labelled as the incorrect one is correct by the source benchmark's
+own scorer. That is 23 of 154 LiveBench reasoning and math pairs in the gpt split (15%) where the pair
+does not contain one correct and one incorrect response.
+
+Limits:
+- JudgeBench ships no answer key and the LiveBench data could not be downloaded here. The ground truth
+  passed to the scorer is the final answer both responses share. Four of them were checked by hand
+  (`757ab337` 45 degrees, `82a6f9e6` 264.5, `2c723771` 8, `5d50e41f` 27 miles). If a shared answer were
+  wrong, both responses would be incorrect and the pair would be invalid for the opposite reason.
+- How these pairs got their label is not established. It is not the LiveBench scorer at any of the
+  three commits.
+- This only finds mislabelled pairs where both responses state the same answer. Pairs where the loser is
+  correct in another form are not covered. The MMLU-Pro pair `70bf4c34` was not tested (different scorer).
+- The claude split has no same-answer pairs by the same extraction.
 
 ## Not done
 
