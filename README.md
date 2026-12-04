@@ -14,6 +14,7 @@ Results so far are in [`audit/FINDINGS.md`](audit/FINDINGS.md).
 | `audit/dev_ids_gpt_split.json` | the 100 sampled pair ids (gpt split) |
 | `audit/same_answer_pairs_gpt.json` | 24 pairs where both responses give the same final answer |
 | `audit/coherence_gpt_split.json` | label-blind coherence scores for all 350 gpt-split pairs |
+| `audit/coherence_claude_split.json` | the same for all 270 claude-split pairs |
 | `audit/scripts/` | sampling, answer extraction, surface-cue checks, judge comparisons |
 
 ## Reproducing

@@ -150,10 +150,32 @@ Reading:
 Limits: the proxy is crude (bigram novelty against another model's text) and validated on five pairs.
 Coherence and correctness are plausibly linked for real, since a response that falls apart is more often
 wrong, so this is a confound in the benchmark and not proof that the labels are wrong. No confidence
-intervals; the 46-pair cell is small. The claude split was not coded (it served as the reference text).
+intervals; the 46-pair cell is small. For the claude split see Finding 6.
+
+## Finding 6: the coherence effect mostly does not replicate on the claude split
+
+Same proxy, coded blind to `label`, output `coherence_claude_split.json`. The reference text here is the
+other 269 pairs of the claude split (leave-one-pair-out), so both splits are scored against Claude text.
+The proxy was not validated by reading on this split.
+
+| Subset | MMLU-Pro | reasoning | math | code | All |
+|---|---|---|---|---|---|
+| all pairs | 77/151 (51%) | 27/51 (53%) | 24/33 (73%) | 19/29 (66%) | 147/264 (56%) |
+| score gap >= 0.10 | 17/31 (55%) | 10/16 (62%) | 5/6 (83%) | 3/6 (50%) | 35/59 (59%) |
+
+- Only 59 of 270 pairs (22%) show a clear gap, against 148 of 350 (42%) in the gpt split.
+- On those 59 the rule scores 59%, which with this n is not distinguishable from 50%. In the gpt split
+  it was 69% on 148.
+- Math is the one family where the proxy lines up with gold in both splits (73% here, 75% in gpt).
+- Five judge runs exist for this split. None shows the pattern from Finding 5 consistently:
+  gpt-4o 66% vs 42% (n = 35 / 24), claude-3-5-sonnet 40% vs 42%, Llama-3.1-70B 54% vs 33%,
+  Llama-3.1-8B 31% vs 46%. Cells are too small to read more into.
+
+So the coherence confound is mainly a property of the gpt split, where responses often fall apart near
+the end. Findings 1, 2 and 5 should be reported per split, not for JudgeBench as a whole.
 
 ## Not done
 
 - livecodebench pairs; full read of the 16 math pairs
 - answer-prior checks (yes/no triples, puzzle positions)
-- human coherence coding to validate the proxy; the same analysis on the claude split
+- human coherence coding to validate the proxy on both splits

@@ -3,6 +3,7 @@ usage: coherence_eval.py DATA.jsonl COHERENCE.json OUTPUTS_DIR"""
 import json, sys, glob, os, collections
 data, cohf, outdir = sys.argv[1:4]
 coh = json.load(open(cohf))
+model = os.path.basename(data).split('response_model=')[1].replace('.jsonl', '')
 rows = {}
 for l in open(data):
     r = json.loads(l); rows[r['pair_id']] = r
@@ -29,7 +30,7 @@ def net(p):
 print('2) judges, tail score. acc = official accuracy; agree = share of decided verdicts that pick the more coherent response')
 print('   %-58s %5s %6s | acc when coherent=gold / coherent!=gold | same, margin>=0.10' % ('judge', 'acc', 'agree'))
 res = []
-for f in sorted(glob.glob(os.path.join(outdir, '*response_model=gpt-4o-2024-05-13*.jsonl'))):
+for f in sorted(glob.glob(os.path.join(outdir, '*response_model=%s,*.jsonl' % model))):
     name = f.split('judge_name=')[1].replace('.jsonl', '').replace(',judge_model=', ' / ')
     ok = n = ag = dec = 0; s = {(t, g): [0, 0] for t in (0, 1) for g in (0, 1)}
     for l in open(f):
