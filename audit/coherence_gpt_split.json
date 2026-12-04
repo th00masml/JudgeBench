@@ -1,0 +1,3152 @@
+{
+"e302b0a0-28d5-5a3c-b1af-fedcf5543e72": {
+"source": "mmlu-pro-law",
+"full_A": 0.3497,
+"full_B": 0.457,
+"tail_A": 0.2689,
+"tail_B": 0.4538,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"2d989dfb-7cf0-549e-945c-3dd060d1fad5": {
+"source": "mmlu-pro-law",
+"full_A": 0.5099,
+"full_B": 0.4741,
+"tail_A": 0.521,
+"tail_B": 0.479,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"138e503c-b09d-5d19-82ff-0b5ddc3e7bf6": {
+"source": "mmlu-pro-law",
+"full_A": 0.3882,
+"full_B": 0.4586,
+"tail_A": 0.2857,
+"tail_B": 0.5378,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8aaa1627-21b0-520f-b698-67cd5d77dbc9": {
+"source": "mmlu-pro-law",
+"full_A": 0.3208,
+"full_B": 0.3033,
+"tail_A": 0.3025,
+"tail_B": 0.2689,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"a4eff39a-4f2e-5cee-a6de-b8e74625269f": {
+"source": "mmlu-pro-law",
+"full_A": 0.2882,
+"full_B": 0.3477,
+"tail_A": 0.3697,
+"tail_B": 0.2857,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"01fb6121-e025-5251-a55f-f903c79e4ec6": {
+"source": "mmlu-pro-law",
+"full_A": 0.3921,
+"full_B": 0.6597,
+"tail_A": 0.2773,
+"tail_B": 0.7563,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8de34479-e94c-5c30-9146-da3d92f7223c": {
+"source": "mmlu-pro-law",
+"full_A": 0.3444,
+"full_B": 0.3821,
+"tail_A": 0.2521,
+"tail_B": 0.437,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a32ef549-a356-5507-8743-1e07d4e61423": {
+"source": "mmlu-pro-law",
+"full_A": 0.4607,
+"full_B": 0.4098,
+"tail_A": 0.4286,
+"tail_B": 0.3866,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"2545077a-25bd-5b66-a42b-e0efb838ecee": {
+"source": "mmlu-pro-law",
+"full_A": 0.4703,
+"full_B": 0.3373,
+"tail_A": 0.3193,
+"tail_B": 0.2689,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"05ea6065-69da-58b9-a53b-872e8d940915": {
+"source": "mmlu-pro-law",
+"full_A": 0.5477,
+"full_B": 0.4675,
+"tail_A": 0.4454,
+"tail_B": 0.3782,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"50e6565c-07f5-57d6-80d8-028498a1251b": {
+"source": "mmlu-pro-law",
+"full_A": 0.3666,
+"full_B": 0.2852,
+"tail_A": 0.3025,
+"tail_B": 0.2689,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"52dc37ec-fb24-59d8-9390-53185cb0c6d1": {
+"source": "mmlu-pro-biology",
+"full_A": 0.236,
+"full_B": 0.2432,
+"tail_A": 0.2689,
+"tail_B": 0.2353,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"3cbbae47-8be1-5e31-868b-3b61d51a777d": {
+"source": "mmlu-pro-biology",
+"full_A": 0.3048,
+"full_B": 0.2795,
+"tail_A": 0.3025,
+"tail_B": 0.2773,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c7aaeea9-830b-56fc-b12c-23ca19c3bb29": {
+"source": "mmlu-pro-biology",
+"full_A": 0.3375,
+"full_B": 0.3711,
+"tail_A": 0.2437,
+"tail_B": 0.2689,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"2328c85f-6803-5f2c-9ccb-f429dea4428c": {
+"source": "mmlu-pro-biology",
+"full_A": 0.5138,
+"full_B": 0.449,
+"tail_A": 0.5126,
+"tail_B": 0.437,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"a3f45559-827d-53c5-9f1b-200ea1876ac8": {
+"source": "mmlu-pro-biology",
+"full_A": 0.4302,
+"full_B": 0.4514,
+"tail_A": 0.4958,
+"tail_B": 0.563,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"14d2e455-2416-5cd3-8913-8f833aeab1b2": {
+"source": "mmlu-pro-biology",
+"full_A": 0.3669,
+"full_B": 0.4626,
+"tail_A": 0.2101,
+"tail_B": 0.3697,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"df6e9ec0-0bd1-51ec-a81f-3a58cc415253": {
+"source": "mmlu-pro-biology",
+"full_A": 0.2399,
+"full_B": 0.4097,
+"tail_A": 0.2689,
+"tail_B": 0.395,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"49c0f568-1ac2-53dc-be78-f3eea93820fd": {
+"source": "mmlu-pro-biology",
+"full_A": 0.3535,
+"full_B": 0.3428,
+"tail_A": 0.4454,
+"tail_B": 0.2605,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"ad732066-b195-5f46-a39f-6f1184aa594b": {
+"source": "mmlu-pro-biology",
+"full_A": 0.5433,
+"full_B": 0.4703,
+"tail_A": 0.6387,
+"tail_B": 0.4958,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"6c5f9b09-193f-5070-9dfd-2dee1f69a9a3": {
+"source": "mmlu-pro-biology",
+"full_A": 0.2957,
+"full_B": 0.3544,
+"tail_A": 0.2689,
+"tail_B": 0.3613,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"79d55355-34c0-5ba7-842e-65671b9858d9": {
+"source": "mmlu-pro-biology",
+"full_A": 0.56,
+"full_B": 0.5725,
+"tail_A": 0.5714,
+"tail_B": 0.6134,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"799a7559-a3b1-5dc3-bec3-54d5e930fd24": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.5916,
+"full_B": 0.6113,
+"tail_A": 0.6891,
+"tail_B": 0.605,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"3b317691-c56f-50df-92a6-8ad2f444dfe4": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.4789,
+"full_B": 0.5147,
+"tail_A": 0.4622,
+"tail_B": 0.5714,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"10c0a6e7-a697-5d79-ac6b-47ed30c4cba5": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.4193,
+"full_B": 0.379,
+"tail_A": 0.4034,
+"tail_B": 0.4454,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"07c3dda8-0f84-5624-9b4a-19ed31d85a2b": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.5222,
+"full_B": 0.4714,
+"tail_A": 0.4622,
+"tail_B": 0.4958,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"544ae546-5220-5ffd-86f3-5b44d4422ab7": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.3613,
+"full_B": 0.4052,
+"tail_A": 0.5126,
+"tail_B": 0.4958,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"352e1a45-3dcb-5fb0-9c38-a6b7f674a084": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.4056,
+"full_B": 0.4075,
+"tail_A": 0.3529,
+"tail_B": 0.3866,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"754b1cf8-067c-513f-a0d3-c8bd401e8afb": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.3227,
+"full_B": 0.3521,
+"tail_A": 0.2941,
+"tail_B": 0.4118,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"81ec57f2-483f-515f-93ff-78a8910b2153": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.4136,
+"full_B": 0.388,
+"tail_A": 0.4454,
+"tail_B": 0.4454,
+"pick_full": "B",
+"pick_tail": null
+},
+"32798f7c-2198-5f6e-8406-a21d71f26eb2": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.505,
+"full_B": 0.4414,
+"tail_A": 0.5714,
+"tail_B": 0.5294,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"4e13a976-9009-5501-87c2-bd1b20c0b84f": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.4231,
+"full_B": 0.4021,
+"tail_A": 0.3193,
+"tail_B": 0.3193,
+"pick_full": "B",
+"pick_tail": null
+},
+"9e079604-2288-52ba-9d89-4868ccd34200": {
+"source": "mmlu-pro-computer science",
+"full_A": 0.5346,
+"full_B": 0.5765,
+"tail_A": 0.5798,
+"tail_B": 0.6218,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ca91b783-54e9-5fb6-9c30-a7ebf3ee7258": {
+"source": "mmlu-pro-health",
+"full_A": 0.3264,
+"full_B": 0.3306,
+"tail_A": 0.2857,
+"tail_B": 0.3277,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"1c76021c-cb8e-5477-8f7e-88855d6dd547": {
+"source": "mmlu-pro-health",
+"full_A": 0.3063,
+"full_B": 0.2538,
+"tail_A": 0.2521,
+"tail_B": 0.2437,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"7ad6fda6-f7dd-5c3a-9d8b-6b50cc35dedd": {
+"source": "mmlu-pro-health",
+"full_A": 0.3099,
+"full_B": 0.4528,
+"tail_A": 0.1681,
+"tail_B": 0.3193,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"b7bbea2c-8e83-50be-a385-70d16a0d507c": {
+"source": "mmlu-pro-health",
+"full_A": 0.4665,
+"full_B": 0.4811,
+"tail_A": 0.479,
+"tail_B": 0.4958,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"0cdc4e4b-d2a3-5218-b01a-c60f2e407d5e": {
+"source": "mmlu-pro-health",
+"full_A": 0.546,
+"full_B": 0.5854,
+"tail_A": 0.4454,
+"tail_B": 0.5546,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"0a347026-2ec5-5879-9635-e6fc818d021b": {
+"source": "mmlu-pro-health",
+"full_A": 0.3219,
+"full_B": 0.3603,
+"tail_A": 0.3277,
+"tail_B": 0.3361,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5b0fa22f-cbfd-5098-95b0-a474deb84c7a": {
+"source": "mmlu-pro-health",
+"full_A": 0.4149,
+"full_B": 0.5477,
+"tail_A": 0.4202,
+"tail_B": 0.4118,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"9eea6f37-5da7-5b9e-81f7-6f27eccf11da": {
+"source": "mmlu-pro-health",
+"full_A": 0.4725,
+"full_B": 0.5138,
+"tail_A": 0.479,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"37577e35-cf0b-5880-97a1-857736d76651": {
+"source": "mmlu-pro-health",
+"full_A": 0.3236,
+"full_B": 0.4892,
+"tail_A": 0.3361,
+"tail_B": 0.4958,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a1b1ff8a-eae1-5c68-b5b1-4d50cb2afc17": {
+"source": "mmlu-pro-health",
+"full_A": 0.3616,
+"full_B": 0.3944,
+"tail_A": 0.3613,
+"tail_B": 0.4538,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"d61248f3-8e80-5097-8892-10c086a492d2": {
+"source": "mmlu-pro-health",
+"full_A": 0.5398,
+"full_B": 0.437,
+"tail_A": 0.5882,
+"tail_B": 0.4454,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"0f999ea7-10a1-5b85-a175-b86d50338266": {
+"source": "mmlu-pro-history",
+"full_A": 0.3718,
+"full_B": 0.3865,
+"tail_A": 0.3613,
+"tail_B": 0.3277,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"2b51f48f-90d7-57f7-8888-30fd13c0d5ff": {
+"source": "mmlu-pro-history",
+"full_A": 0.2582,
+"full_B": 0.279,
+"tail_A": 0.3697,
+"tail_B": 0.1933,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"d1dd83a6-7ccb-5f83-983e-f6fc38783836": {
+"source": "mmlu-pro-history",
+"full_A": 0.5393,
+"full_B": 0.479,
+"tail_A": 0.5294,
+"tail_B": 0.4706,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"6ed13f8d-9733-5839-a628-22c6ec6c9f27": {
+"source": "mmlu-pro-history",
+"full_A": 0.5287,
+"full_B": 0.5588,
+"tail_A": 0.605,
+"tail_B": 0.5966,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"ff5f3ce7-1423-5df5-922d-644070dfaea0": {
+"source": "mmlu-pro-history",
+"full_A": 0.3363,
+"full_B": 0.3792,
+"tail_A": 0.3109,
+"tail_B": 0.4034,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f7dc91ae-4e50-51e8-aa72-34723a3b4c85": {
+"source": "mmlu-pro-history",
+"full_A": 0.4859,
+"full_B": 0.4112,
+"tail_A": 0.5882,
+"tail_B": 0.4538,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"d9cc990f-fb19-521e-a8fa-68f3325f8730": {
+"source": "mmlu-pro-history",
+"full_A": 0.4182,
+"full_B": 0.5342,
+"tail_A": 0.563,
+"tail_B": 0.521,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"3ca30a63-18e2-5f42-b7ec-433617b85cd6": {
+"source": "mmlu-pro-history",
+"full_A": 0.4294,
+"full_B": 0.4368,
+"tail_A": 0.3697,
+"tail_B": 0.3361,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"5e29323a-13d7-5bb1-814b-1b38db3dfc50": {
+"source": "mmlu-pro-history",
+"full_A": 0.3538,
+"full_B": 0.3188,
+"tail_A": 0.3529,
+"tail_B": 0.3445,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"14ead85f-e4c6-5ae2-a586-6388d9b9b4f1": {
+"source": "mmlu-pro-history",
+"full_A": 0.5181,
+"full_B": 0.5135,
+"tail_A": 0.4874,
+"tail_B": 0.4118,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"a22906b1-02f2-59da-ba1f-7a75487ba740": {
+"source": "mmlu-pro-history",
+"full_A": 0.3411,
+"full_B": 0.3515,
+"tail_A": 0.437,
+"tail_B": 0.3193,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"5b13ebd9-3880-5331-bfcf-ac5ab4bed92a": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.3587,
+"full_B": 0.3286,
+"tail_A": 0.3697,
+"tail_B": 0.2857,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c20860f9-7468-546b-ae86-4ae6a6493de9": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.3718,
+"full_B": 0.3277,
+"tail_A": 0.3866,
+"tail_B": 0.2857,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"7c22d528-b258-5125-9bcc-877df3431ae1": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.5497,
+"full_B": 0.3759,
+"tail_A": 0.5714,
+"tail_B": 0.2017,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"faba206f-9a89-5991-9ac3-f43727d2a566": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.4819,
+"full_B": 0.5597,
+"tail_A": 0.4958,
+"tail_B": 0.6218,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"e9963b54-87aa-5b3f-b524-66ed9f7b5489": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.427,
+"full_B": 0.4162,
+"tail_A": 0.4034,
+"tail_B": 0.3782,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"4d2085b1-24e4-5bcd-959a-13d3a83e39cd": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.5406,
+"full_B": 0.54,
+"tail_A": 0.4538,
+"tail_B": 0.5378,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"c67cf264-33f9-5730-aeea-a7364756a96b": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.3971,
+"full_B": 0.4386,
+"tail_A": 0.4538,
+"tail_B": 0.521,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ef607538-1628-5cce-bc92-093ff755586d": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.4794,
+"full_B": 0.5026,
+"tail_A": 0.4706,
+"tail_B": 0.4706,
+"pick_full": "A",
+"pick_tail": null
+},
+"803e5d58-0c62-5946-9738-ceeea2e4aaa2": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.2404,
+"full_B": 0.3701,
+"tail_A": 0.1681,
+"tail_B": 0.4118,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"9536d58f-8a88-53be-b97e-45bb2d457c12": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.3221,
+"full_B": 0.4213,
+"tail_A": 0.3109,
+"tail_B": 0.4706,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"cc8d0d03-7d7e-5728-8bd6-fa03589c976d": {
+"source": "mmlu-pro-psychology",
+"full_A": 0.2552,
+"full_B": 0.3212,
+"tail_A": 0.2521,
+"tail_B": 0.3277,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"b6ade862-109b-5788-8c0c-eabe1f7e205a": {
+"source": "mmlu-pro-other",
+"full_A": 0.4772,
+"full_B": 0.6262,
+"tail_A": 0.5042,
+"tail_B": 0.7143,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"907c3d20-a0dc-5b21-b4ba-1e784d7cfaf6": {
+"source": "mmlu-pro-other",
+"full_A": 0.3645,
+"full_B": 0.3599,
+"tail_A": 0.5714,
+"tail_B": 0.5294,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"585e5a43-454b-56f7-aba3-fb4e22938020": {
+"source": "mmlu-pro-other",
+"full_A": 0.4215,
+"full_B": 0.4784,
+"tail_A": 0.3697,
+"tail_B": 0.4706,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"b1614f17-39fb-564a-84c7-bcd7a2054dc8": {
+"source": "mmlu-pro-other",
+"full_A": 0.2427,
+"full_B": 0.5227,
+"tail_A": 0.2941,
+"tail_B": 0.4118,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ebe368cb-5783-5f03-8471-e31295bc4438": {
+"source": "mmlu-pro-other",
+"full_A": 0.4433,
+"full_B": 0.4632,
+"tail_A": 0.521,
+"tail_B": 0.4706,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"35e4e1cd-ccdf-51ae-8fee-687a634c6c2e": {
+"source": "mmlu-pro-other",
+"full_A": 0.4856,
+"full_B": 0.4548,
+"tail_A": 0.4286,
+"tail_B": 0.395,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c6b860be-9938-5c34-97fc-70dfc51bbfb7": {
+"source": "mmlu-pro-other",
+"full_A": 0.4225,
+"full_B": 0.4684,
+"tail_A": 0.4118,
+"tail_B": 0.479,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a13f48e6-1d51-5076-94bf-ff0303e4c198": {
+"source": "mmlu-pro-other",
+"full_A": 0.3668,
+"full_B": 0.2976,
+"tail_A": 0.2857,
+"tail_B": 0.1933,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"8609c463-a567-5b57-838f-12e3dac9fa8b": {
+"source": "mmlu-pro-other",
+"full_A": 0.5644,
+"full_B": 0.5819,
+"tail_A": 0.5714,
+"tail_B": 0.6639,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"122e221d-9581-5240-889a-1106c2d167c0": {
+"source": "mmlu-pro-other",
+"full_A": 0.5149,
+"full_B": 0.5167,
+"tail_A": 0.5042,
+"tail_B": 0.5126,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"336452fa-776b-5de9-98c8-2a6685d840fa": {
+"source": "mmlu-pro-other",
+"full_A": 0.5187,
+"full_B": 0.4643,
+"tail_A": 0.5882,
+"tail_B": 0.5042,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"dcfbadd5-4b7c-5ffd-b66d-5cb0a380605d": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.6657,
+"full_B": 0.6196,
+"tail_A": 0.6639,
+"tail_B": 0.563,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"b57ea8df-78c5-5e71-9545-973d9c2d4bb5": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.3645,
+"full_B": 0.4,
+"tail_A": 0.3277,
+"tail_B": 0.3529,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"70bf4c34-6b15-53e6-bb19-9094bdaf6c9f": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.5484,
+"full_B": 0.516,
+"tail_A": 0.5294,
+"tail_B": 0.4958,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"2aa40f83-9d2a-5a22-8c37-817397efb2e7": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.2804,
+"full_B": 0.3811,
+"tail_A": 0.3445,
+"tail_B": 0.2689,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"f1b17db1-5206-504d-a8b0-3213449e41f5": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.3514,
+"full_B": 0.3071,
+"tail_A": 0.3782,
+"tail_B": 0.3529,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"b958ea91-8f2a-55be-8c8b-d61cf90f5076": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.4739,
+"full_B": 0.4,
+"tail_A": 0.479,
+"tail_B": 0.4202,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"aecacdc0-1dfc-5339-b6c7-eea5baa1471d": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.4618,
+"full_B": 0.4788,
+"tail_A": 0.4286,
+"tail_B": 0.4622,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"2f665bcd-7aee-539b-9acf-142548185b64": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.258,
+"full_B": 0.3727,
+"tail_A": 0.2773,
+"tail_B": 0.4034,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"fb954577-c6d1-524a-bf7c-c64f0c005022": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.4645,
+"full_B": 0.4453,
+"tail_A": 0.3445,
+"tail_B": 0.3782,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"bfd0002d-e137-5a79-a7fd-c2ef9ad12a1f": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.2405,
+"full_B": 0.2157,
+"tail_A": 0.2353,
+"tail_B": 0.1765,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"0e1ead11-84ae-5d48-b237-509be76fdcbb": {
+"source": "mmlu-pro-philosophy",
+"full_A": 0.5298,
+"full_B": 0.477,
+"tail_A": 0.5378,
+"tail_B": 0.5294,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"766bdf22-3677-53bf-9c46-4fb984430682": {
+"source": "mmlu-pro-economics",
+"full_A": 0.479,
+"full_B": 0.5266,
+"tail_A": 0.3866,
+"tail_B": 0.5378,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a5c0fd0a-7440-5461-9a32-c6c5ff574ae0": {
+"source": "mmlu-pro-economics",
+"full_A": 0.3973,
+"full_B": 0.4045,
+"tail_A": 0.4622,
+"tail_B": 0.395,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"aaf21925-4fcc-5841-b6e5-9afdf75a3b2e": {
+"source": "mmlu-pro-economics",
+"full_A": 0.3178,
+"full_B": 0.3941,
+"tail_A": 0.395,
+"tail_B": 0.479,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f805817d-968d-5b0b-a2b2-4c62c9b848d3": {
+"source": "mmlu-pro-economics",
+"full_A": 0.4848,
+"full_B": 0.4298,
+"tail_A": 0.437,
+"tail_B": 0.437,
+"pick_full": "B",
+"pick_tail": null
+},
+"f48459b1-bc3e-56f2-a323-d4ccea830765": {
+"source": "mmlu-pro-economics",
+"full_A": 0.3728,
+"full_B": 0.3077,
+"tail_A": 0.3697,
+"tail_B": 0.2857,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"12ab4b20-e60b-59ca-b20b-500b12900def": {
+"source": "mmlu-pro-economics",
+"full_A": 0.4569,
+"full_B": 0.5314,
+"tail_A": 0.3697,
+"tail_B": 0.4538,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"91f41b79-7c04-5300-b622-e6f1cad3f741": {
+"source": "mmlu-pro-economics",
+"full_A": 0.6199,
+"full_B": 0.4561,
+"tail_A": 0.7815,
+"tail_B": 0.5546,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"07019bab-fc3e-5c91-ac9c-36869cfe79b0": {
+"source": "mmlu-pro-economics",
+"full_A": 0.2623,
+"full_B": 0.458,
+"tail_A": 0.3193,
+"tail_B": 0.3613,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ba87d469-ec2e-5a8f-95e8-b3065f20b584": {
+"source": "mmlu-pro-economics",
+"full_A": 0.3972,
+"full_B": 0.3894,
+"tail_A": 0.3025,
+"tail_B": 0.4118,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"3c6f3a85-c058-543a-8226-852972410970": {
+"source": "mmlu-pro-economics",
+"full_A": 0.3794,
+"full_B": 0.3914,
+"tail_A": 0.3697,
+"tail_B": 0.3866,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"2daba22f-aca4-5206-a3cb-a0ff0203d831": {
+"source": "mmlu-pro-economics",
+"full_A": 0.2898,
+"full_B": 0.2997,
+"tail_A": 0.3025,
+"tail_B": 0.3109,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"bd6f87f2-cb60-58b3-8b27-4eceab2bfc79": {
+"source": "mmlu-pro-math",
+"full_A": 0.3199,
+"full_B": 0.3768,
+"tail_A": 0.3193,
+"tail_B": 0.479,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"6de9c1f2-0d31-5d07-a796-7dd245667f4f": {
+"source": "mmlu-pro-math",
+"full_A": 0.4279,
+"full_B": 0.417,
+"tail_A": 0.4202,
+"tail_B": 0.3613,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"405f3561-1bb7-56f5-88a2-c28cec94c5d4": {
+"source": "mmlu-pro-math",
+"full_A": 0.3631,
+"full_B": 0.3659,
+"tail_A": 0.6218,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"000ad3d2-6b2a-5bee-baf2-fdf780b4e068": {
+"source": "mmlu-pro-math",
+"full_A": 0.1362,
+"full_B": 0.3065,
+"tail_A": 0.1429,
+"tail_B": 0.4958,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8ac653fc-14f9-58aa-8306-e008d51ca0eb": {
+"source": "mmlu-pro-math",
+"full_A": 0.5317,
+"full_B": 0.3936,
+"tail_A": 0.6471,
+"tail_B": 0.3697,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"730909ae-6903-517a-ad99-9991d2cfc217": {
+"source": "mmlu-pro-math",
+"full_A": 0.3879,
+"full_B": 0.4203,
+"tail_A": 0.479,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"40c35c1b-4d3a-56ae-a7fa-22307efca211": {
+"source": "mmlu-pro-math",
+"full_A": 0.3462,
+"full_B": 0.3077,
+"tail_A": 0.4874,
+"tail_B": 0.2773,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"e8f304d3-029a-5738-84eb-1268268a44da": {
+"source": "mmlu-pro-math",
+"full_A": 0.4864,
+"full_B": 0.3319,
+"tail_A": 0.4454,
+"tail_B": 0.3109,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"26d7ab00-c73b-5b3e-8bc3-4a8f941fceb7": {
+"source": "mmlu-pro-math",
+"full_A": 0.4954,
+"full_B": 0.6125,
+"tail_A": 0.5294,
+"tail_B": 0.5462,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"57ee26c0-cc5d-5c32-b782-c7b5e5da5730": {
+"source": "mmlu-pro-math",
+"full_A": 0.4153,
+"full_B": 0.3962,
+"tail_A": 0.4286,
+"tail_B": 0.4286,
+"pick_full": "B",
+"pick_tail": null
+},
+"af8bbf3a-253a-5a14-8ec9-27d0f093d61d": {
+"source": "mmlu-pro-math",
+"full_A": 0.3665,
+"full_B": 0.3187,
+"tail_A": 0.2941,
+"tail_B": 0.3697,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"cd01c08e-2906-5d2a-b3d8-3d3425f397db": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.5545,
+"full_B": 0.5099,
+"tail_A": 0.563,
+"tail_B": 0.4202,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"ed01d44a-e1bc-5833-9a59-ea5f5a9ebd60": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.5196,
+"full_B": 0.5902,
+"tail_A": 0.6891,
+"tail_B": 0.6303,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"1ca1b199-b089-5951-8a57-28a320573def": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.6342,
+"full_B": 0.5133,
+"tail_A": 0.7143,
+"tail_B": 0.605,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"aedbe1ff-42f3-5222-85e0-1b98c5af67bb": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.5207,
+"full_B": 0.5902,
+"tail_A": 0.6303,
+"tail_B": 0.6471,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"129dfd5d-5786-57e3-8548-df0d26a42659": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.5575,
+"full_B": 0.5742,
+"tail_A": 0.4874,
+"tail_B": 0.7143,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"02c8d6ef-f58a-5bf5-8b05-0a6719e16f20": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.661,
+"full_B": 0.5439,
+"tail_A": 0.6807,
+"tail_B": 0.5966,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"35eb196e-50d4-5501-8f44-cc5dc85f6291": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.5467,
+"full_B": 0.5342,
+"tail_A": 0.5294,
+"tail_B": 0.4622,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"ea56946d-14fb-5016-9550-1216f26856f5": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.6657,
+"full_B": 0.6556,
+"tail_A": 0.6303,
+"tail_B": 0.563,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"57500a89-7795-5299-b6a8-d0ab8da2687a": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.5656,
+"full_B": 0.5446,
+"tail_A": 0.5882,
+"tail_B": 0.6218,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"7437394e-a300-5428-b321-e3ce7dd9b694": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.6077,
+"full_B": 0.5479,
+"tail_A": 0.7227,
+"tail_B": 0.5882,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"d50b6560-bbb7-5118-b329-8ed50c155365": {
+"source": "mmlu-pro-chemistry",
+"full_A": 0.7319,
+"full_B": 0.5588,
+"tail_A": 0.7899,
+"tail_B": 0.5378,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"a6f94de7-dee6-579b-852a-1be7ca389cd2": {
+"source": "mmlu-pro-physics",
+"full_A": 0.5283,
+"full_B": 0.5878,
+"tail_A": 0.5283,
+"tail_B": 0.6218,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"c9d03d78-9962-58e3-a776-703b910cde29": {
+"source": "mmlu-pro-physics",
+"full_A": 0.5945,
+"full_B": 0.5349,
+"tail_A": 0.605,
+"tail_B": 0.6807,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"df1964d5-629f-5b4a-bcd5-79137e8f3bc5": {
+"source": "mmlu-pro-physics",
+"full_A": 0.5156,
+"full_B": 0.4803,
+"tail_A": 0.4706,
+"tail_B": 0.6218,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"9fbc9238-47af-5656-ac85-cf5b0c00fd8f": {
+"source": "mmlu-pro-physics",
+"full_A": 0.4981,
+"full_B": 0.6037,
+"tail_A": 0.4454,
+"tail_B": 0.7143,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"e23cdc82-bbf1-5378-9404-d94c1e7ce2ef": {
+"source": "mmlu-pro-physics",
+"full_A": 0.4508,
+"full_B": 0.4331,
+"tail_A": 0.6471,
+"tail_B": 0.6134,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"6f1bd679-4ba1-51ba-b65d-c7463e2134bf": {
+"source": "mmlu-pro-physics",
+"full_A": 0.4626,
+"full_B": 0.506,
+"tail_A": 0.5126,
+"tail_B": 0.5546,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"d2b16371-9e1f-5869-aa69-579218b20eaa": {
+"source": "mmlu-pro-physics",
+"full_A": 0.5789,
+"full_B": 0.637,
+"tail_A": 0.6555,
+"tail_B": 0.6975,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"c0fceb61-37b0-5049-84c3-9add01413cc8": {
+"source": "mmlu-pro-physics",
+"full_A": 0.2944,
+"full_B": 0.213,
+"tail_A": 0.3277,
+"tail_B": 0.2521,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"34e8d16b-9824-5373-b735-d25a3df21044": {
+"source": "mmlu-pro-physics",
+"full_A": 0.4847,
+"full_B": 0.4952,
+"tail_A": 0.6303,
+"tail_B": 0.5126,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"e3de7dfc-4b9e-5476-b7af-92d7d00bf2d3": {
+"source": "mmlu-pro-physics",
+"full_A": 0.4585,
+"full_B": 0.5199,
+"tail_A": 0.3697,
+"tail_B": 0.6807,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"70ed90f8-052e-5088-a47b-70b409d2b518": {
+"source": "mmlu-pro-physics",
+"full_A": 0.5638,
+"full_B": 0.6619,
+"tail_A": 0.5462,
+"tail_B": 0.5966,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"c89566b4-5831-5242-8ae9-45c2f0ae955c": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.477,
+"full_B": 0.5,
+"tail_A": 0.4034,
+"tail_B": 0.4874,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"83adf077-567f-5ce2-91e7-bf02decdaa21": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.7436,
+"full_B": 0.6014,
+"tail_A": 0.7647,
+"tail_B": 0.563,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"3e2b3d28-4ac1-5898-ad61-f5a58cee8698": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.6503,
+"full_B": 0.5135,
+"tail_A": 0.8655,
+"tail_B": 0.6134,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"82f31019-2814-5ac8-a269-2c247e9a0833": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.5091,
+"full_B": 0.5493,
+"tail_A": 0.5462,
+"tail_B": 0.479,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"c1891f8b-2cce-52b7-868c-6c072e79701e": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.5237,
+"full_B": 0.5794,
+"tail_A": 0.6471,
+"tail_B": 0.605,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"b82d8f3f-f994-5775-b1b1-13420519ca81": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.6084,
+"full_B": 0.6609,
+"tail_A": 0.5798,
+"tail_B": 0.6555,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"3be26fc0-ead5-5d0f-8c87-2feb0524e902": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.5059,
+"full_B": 0.5498,
+"tail_A": 0.5714,
+"tail_B": 0.5294,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"9636f59f-6396-54cc-8bed-6842a7f28f74": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.4506,
+"full_B": 0.5203,
+"tail_A": 0.5126,
+"tail_B": 0.6807,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"3239d81d-8220-5b81-99e0-1b7a470df3be": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.3027,
+"full_B": 0.3062,
+"tail_A": 0.2437,
+"tail_B": 0.3445,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"c7bb7c2b-6fb2-5254-a773-9046ca946006": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.4865,
+"full_B": 0.5016,
+"tail_A": 0.5546,
+"tail_B": 0.5882,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"bd2ab0d9-9fed-5c10-94a7-efa1750148f4": {
+"source": "mmlu-pro-engineering",
+"full_A": 0.611,
+"full_B": 0.5294,
+"tail_A": 0.6134,
+"tail_B": 0.6134,
+"pick_full": "B",
+"pick_tail": null
+},
+"a6cfbfd9-3c72-5081-9433-8f57a9851d51": {
+"source": "mmlu-pro-business",
+"full_A": 0.5254,
+"full_B": 0.5166,
+"tail_A": 0.5378,
+"tail_B": 0.5378,
+"pick_full": "B",
+"pick_tail": null
+},
+"97e2c15b-92c8-5934-bf37-c46fbf095930": {
+"source": "mmlu-pro-business",
+"full_A": 0.437,
+"full_B": 0.4462,
+"tail_A": 0.4706,
+"tail_B": 0.4454,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"6ad28b38-685f-5146-ab23-ff8fbcc81210": {
+"source": "mmlu-pro-business",
+"full_A": 0.5094,
+"full_B": 0.5414,
+"tail_A": 0.4874,
+"tail_B": 0.5966,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"591677d2-ac1a-5a7c-9e21-b4918155fc9b": {
+"source": "mmlu-pro-business",
+"full_A": 0.4699,
+"full_B": 0.4722,
+"tail_A": 0.4286,
+"tail_B": 0.4874,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"6a01ee27-4246-5bb7-b1b7-bbea2dc28deb": {
+"source": "mmlu-pro-business",
+"full_A": 0.5097,
+"full_B": 0.4264,
+"tail_A": 0.6975,
+"tail_B": 0.5546,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"83ec31fe-5063-5c77-9b1e-0c32f113a042": {
+"source": "mmlu-pro-business",
+"full_A": 0.4439,
+"full_B": 0.6062,
+"tail_A": 0.6218,
+"tail_B": 0.6387,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"af372926-1fbb-54bf-aff8-14c9cde2db90": {
+"source": "mmlu-pro-business",
+"full_A": 0.3585,
+"full_B": 0.4371,
+"tail_A": 0.3697,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"437c2f78-9c2a-50d0-a600-5d2d355ee14e": {
+"source": "mmlu-pro-business",
+"full_A": 0.4818,
+"full_B": 0.5361,
+"tail_A": 0.4538,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8b33bb85-b242-5845-83f0-5cb7e32be529": {
+"source": "mmlu-pro-business",
+"full_A": 0.4767,
+"full_B": 0.6438,
+"tail_A": 0.4874,
+"tail_B": 0.6387,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"58d81545-6e2e-5388-b1b7-05ec20157459": {
+"source": "mmlu-pro-business",
+"full_A": 0.6743,
+"full_B": 0.5666,
+"tail_A": 0.8739,
+"tail_B": 0.7815,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"0f1fed13-d89e-5956-a5f9-11befbdb47fb": {
+"source": "mmlu-pro-business",
+"full_A": 0.4749,
+"full_B": 0.5484,
+"tail_A": 0.5294,
+"tail_B": 0.7143,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5a794b9e-e12f-5fbb-872c-c47b6c301b65": {
+"source": "livebench-math",
+"full_A": 0.3306,
+"full_B": 0.41,
+"tail_A": 0.3697,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5c614de5-0a80-5981-bb36-2690b198168c": {
+"source": "livebench-math",
+"full_A": 0.2212,
+"full_B": 0.25,
+"tail_A": 0.2212,
+"tail_B": 0.2017,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"1d13565a-862e-591d-917e-47686c15db7c": {
+"source": "livebench-math",
+"full_A": 0.2687,
+"full_B": 0.2714,
+"tail_A": 0.2689,
+"tail_B": 0.2689,
+"pick_full": "A",
+"pick_tail": null
+},
+"82a6f9e6-aa7f-5380-8503-2227e0455f1e": {
+"source": "livebench-math",
+"full_A": 0.2177,
+"full_B": 0.2388,
+"tail_A": 0.2017,
+"tail_B": 0.2388,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5bea4109-3545-525a-813e-4b7f2a95a91b": {
+"source": "livebench-math",
+"full_A": 0.6497,
+"full_B": 0.6799,
+"tail_A": 0.8403,
+"tail_B": 0.7563,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"757ab337-289d-5f6b-a0ec-a437dd603566": {
+"source": "livebench-math",
+"full_A": 0.3025,
+"full_B": 0.2131,
+"tail_A": 0.3025,
+"tail_B": 0.2185,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"5d50e41f-9f6b-5ba2-9e9e-43582bf89c1b": {
+"source": "livebench-math",
+"full_A": 0.4481,
+"full_B": 0.5455,
+"tail_A": 0.4874,
+"tail_B": 0.5546,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"fdc57db0-8efc-5258-8a61-d514c7e73885": {
+"source": "livebench-math",
+"full_A": 0.1676,
+"full_B": 0.2553,
+"tail_A": 0.1176,
+"tail_B": 0.2437,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"bd8ba4d9-624a-5dc9-a6ae-19c122b406ae": {
+"source": "livebench-math",
+"full_A": 0.5088,
+"full_B": 0.6618,
+"tail_A": 0.5882,
+"tail_B": 0.7899,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"dca9614e-d4c0-5595-8d06-91d8b33e86ff": {
+"source": "livebench-math",
+"full_A": 0.3356,
+"full_B": 0.2632,
+"tail_A": 0.3613,
+"tail_B": 0.2632,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"58c85976-b7dd-5739-9f8c-e4943c0a1101": {
+"source": "livebench-math",
+"full_A": 0.3368,
+"full_B": 0.2422,
+"tail_A": 0.3368,
+"tail_B": 0.2521,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"9d94bfdf-55a6-506d-a64d-1f7951381e60": {
+"source": "livebench-math",
+"full_A": 0.2908,
+"full_B": 0.4532,
+"tail_A": 0.3529,
+"tail_B": 0.7143,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8ee34b7b-a0b2-58d4-985a-31715271fb9b": {
+"source": "livebench-math",
+"full_A": 0.4626,
+"full_B": 0.4427,
+"tail_A": 0.5042,
+"tail_B": 0.4454,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c5b7580d-a60f-5cb0-bc3b-0e01afda4e20": {
+"source": "livebench-math",
+"full_A": 0.3149,
+"full_B": 0.32,
+"tail_A": 0.3782,
+"tail_B": 0.395,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f8e093c3-2e73-5a58-86e7-672074882f25": {
+"source": "livebench-math",
+"full_A": 0.3594,
+"full_B": 0.3455,
+"tail_A": 0.3361,
+"tail_B": 0.3529,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"2c723771-3d54-5cf9-8180-7d502a4a4b1b": {
+"source": "livebench-math",
+"full_A": 0.526,
+"full_B": 0.6096,
+"tail_A": 0.563,
+"tail_B": 0.6471,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ff0ed36d-26d0-5968-b604-f9ca19372834": {
+"source": "livebench-math",
+"full_A": 0.4149,
+"full_B": 0.2915,
+"tail_A": 0.521,
+"tail_B": 0.2773,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"0ffbf15d-cbdf-5569-928b-adf90e0df935": {
+"source": "livebench-math",
+"full_A": 0.2216,
+"full_B": 0.3401,
+"tail_A": 0.2185,
+"tail_B": 0.3782,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"12684959-2d5c-5dd7-8166-cf6dd83e6ef2": {
+"source": "livebench-math",
+"full_A": 0.4708,
+"full_B": 0.3634,
+"tail_A": 0.6807,
+"tail_B": 0.4454,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"87441abb-f436-5d0f-b92b-355e3f249c9d": {
+"source": "livebench-math",
+"full_A": 0.25,
+"full_B": 0.2604,
+"tail_A": 0.2017,
+"tail_B": 0.2353,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"05b84cf4-8994-51d8-9685-4c1c997780f1": {
+"source": "livebench-math",
+"full_A": 0.4223,
+"full_B": 0.4201,
+"tail_A": 0.4874,
+"tail_B": 0.521,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"b07c4ba0-3480-5111-af8f-5cc69813a54b": {
+"source": "livebench-math",
+"full_A": 0.1632,
+"full_B": 0.3081,
+"tail_A": 0.1345,
+"tail_B": 0.2269,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ee5ac8bd-2e05-5542-8081-c7125040dbb6": {
+"source": "livebench-math",
+"full_A": 0.4312,
+"full_B": 0.2947,
+"tail_A": 0.5042,
+"tail_B": 0.2353,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"a0f77206-6e2b-57af-8e32-664794ad10de": {
+"source": "livebench-math",
+"full_A": 0.4205,
+"full_B": 0.3529,
+"tail_A": 0.5546,
+"tail_B": 0.479,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"943bf94c-9ba1-5b9b-9ec4-038c8f3e11d7": {
+"source": "livebench-math",
+"full_A": 0.2797,
+"full_B": 0.2798,
+"tail_A": 0.2857,
+"tail_B": 0.3025,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"e447d2a3-bd18-58cd-8b87-6d19b03842e0": {
+"source": "livebench-math",
+"full_A": 0.3985,
+"full_B": 0.3956,
+"tail_A": 0.437,
+"tail_B": 0.5126,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"ef75bc50-4262-58cc-82f4-8d3c5bcac8db": {
+"source": "livebench-math",
+"full_A": 0.3904,
+"full_B": 0.5246,
+"tail_A": 0.4874,
+"tail_B": 0.7227,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"70e2b4e6-a5a5-5f50-b838-e00cdd38df24": {
+"source": "livebench-math",
+"full_A": 0.5686,
+"full_B": 0.4803,
+"tail_A": 0.7311,
+"tail_B": 0.4958,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"4b324d8b-aac1-5d0a-af11-cebaa6759e67": {
+"source": "livebench-math",
+"full_A": 0.403,
+"full_B": 0.5036,
+"tail_A": 0.3782,
+"tail_B": 0.4958,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"4d8e7667-fd3a-5986-97c3-5387399bd870": {
+"source": "livebench-math",
+"full_A": 0.3632,
+"full_B": 0.3616,
+"tail_A": 0.2941,
+"tail_B": 0.3361,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"82a36944-06f6-5dbd-8641-173effc5ab41": {
+"source": "livebench-math",
+"full_A": 0.7518,
+"full_B": 0.6797,
+"tail_A": 0.8067,
+"tail_B": 0.605,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"7f8f7cf1-b408-534a-a214-c441d3d51ab4": {
+"source": "livebench-math",
+"full_A": 0.3826,
+"full_B": 0.3568,
+"tail_A": 0.2689,
+"tail_B": 0.3193,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"d3c9f4fb-13a9-50f9-859a-3dbf42e8b866": {
+"source": "livebench-math",
+"full_A": 0.4586,
+"full_B": 0.4812,
+"tail_A": 0.4958,
+"tail_B": 0.6387,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f1c7c73d-5483-5c3e-87af-09b237cbab84": {
+"source": "livebench-math",
+"full_A": 0.6,
+"full_B": 0.6022,
+"tail_A": 0.7143,
+"tail_B": 0.7731,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"30756abc-c659-5660-9797-d952b638ea2c": {
+"source": "livebench-math",
+"full_A": 0.3068,
+"full_B": 0.2976,
+"tail_A": 0.3277,
+"tail_B": 0.2941,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"cae46f34-3909-5086-9b39-dd0aa53e4063": {
+"source": "livebench-math",
+"full_A": 0.3516,
+"full_B": 0.3058,
+"tail_A": 0.3697,
+"tail_B": 0.2941,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c74d8fde-41a2-527e-95ab-705a625e053c": {
+"source": "livebench-math",
+"full_A": 0.5764,
+"full_B": 0.6114,
+"tail_A": 0.6555,
+"tail_B": 0.5294,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"14b93463-77aa-5c25-97e4-c866760260ac": {
+"source": "livebench-math",
+"full_A": 0.3453,
+"full_B": 0.6019,
+"tail_A": 0.4202,
+"tail_B": 0.7647,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"d71a5264-231b-5af8-829d-9ee50f0acf90": {
+"source": "livebench-math",
+"full_A": 0.2784,
+"full_B": 0.3,
+"tail_A": 0.3025,
+"tail_B": 0.3445,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"6ca62e73-d6a9-53f1-b27f-d4d17d982e6c": {
+"source": "livebench-math",
+"full_A": 0.348,
+"full_B": 0.6011,
+"tail_A": 0.2941,
+"tail_B": 0.6723,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a42d3d72-c38b-5cb4-adff-142e4d0f7736": {
+"source": "livebench-math",
+"full_A": 0.2846,
+"full_B": 0.2638,
+"tail_A": 0.4118,
+"tail_B": 0.2017,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"db445e7f-6ad7-5e62-b182-67c5777f80e7": {
+"source": "livebench-math",
+"full_A": 0.5512,
+"full_B": 0.4511,
+"tail_A": 0.5798,
+"tail_B": 0.4622,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"1c4387ea-e443-5233-956d-ca32e3b79b2e": {
+"source": "livebench-math",
+"full_A": 0.5215,
+"full_B": 0.5652,
+"tail_A": 0.5966,
+"tail_B": 0.6723,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"4d9614d8-c288-5d5a-9620-745459190569": {
+"source": "livebench-math",
+"full_A": 0.3406,
+"full_B": 0.301,
+"tail_A": 0.437,
+"tail_B": 0.3445,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"5a224ae8-0f94-5589-a55c-b85457acdac8": {
+"source": "livebench-math",
+"full_A": 0.5028,
+"full_B": 0.4521,
+"tail_A": 0.5966,
+"tail_B": 0.4034,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"d7fa35b0-1cda-5192-9404-63d329152d26": {
+"source": "livebench-math",
+"full_A": 0.2103,
+"full_B": 0.3171,
+"tail_A": 0.2521,
+"tail_B": 0.3613,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"c0ce2554-eafc-5ddd-8c32-677e4fce563e": {
+"source": "livebench-math",
+"full_A": 0.3432,
+"full_B": 0.3707,
+"tail_A": 0.5126,
+"tail_B": 0.4874,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"2862a52e-5004-549c-8cd9-d499f752d0e1": {
+"source": "livebench-math",
+"full_A": 0.3116,
+"full_B": 0.4148,
+"tail_A": 0.3277,
+"tail_B": 0.5378,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"dfbdd178-525e-5e35-8fe4-809fb6ef6199": {
+"source": "livebench-math",
+"full_A": 0.6426,
+"full_B": 0.618,
+"tail_A": 0.5966,
+"tail_B": 0.6555,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"309a5084-bce2-5bf1-b3d3-6fa9449ae2f8": {
+"source": "livebench-math",
+"full_A": 0.5963,
+"full_B": 0.4405,
+"tail_A": 0.8487,
+"tail_B": 0.4874,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"b846cd69-0d48-5a2e-bc1a-49bc7e812473": {
+"source": "livebench-math",
+"full_A": 0.5874,
+"full_B": 0.6886,
+"tail_A": 0.7059,
+"tail_B": 0.916,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"2470ffa8-06f5-584d-90ed-6457745c4afc": {
+"source": "livebench-math",
+"full_A": 0.4741,
+"full_B": 0.6397,
+"tail_A": 0.5294,
+"tail_B": 0.8235,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f3d9764d-347d-5b58-bf39-5ad1e07a5c1a": {
+"source": "livebench-math",
+"full_A": 0.7199,
+"full_B": 0.6247,
+"tail_A": 0.9412,
+"tail_B": 0.7815,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"bfaf6335-5640-599d-8e95-7789f7ec864a": {
+"source": "livebench-math",
+"full_A": 0.271,
+"full_B": 0.2542,
+"tail_A": 0.2353,
+"tail_B": 0.2185,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"b93ffd05-7ed5-51be-9e67-f85416d20872": {
+"source": "livebench-math",
+"full_A": 0.4309,
+"full_B": 0.309,
+"tail_A": 0.5378,
+"tail_B": 0.3445,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"09e7761f-dc12-5dec-9ea1-d01ef98c48e9": {
+"source": "livebench-math",
+"full_A": 0.2649,
+"full_B": 0.3166,
+"tail_A": 0.2941,
+"tail_B": 0.3613,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ef208923-d43f-5596-9503-908848c178cd": {
+"source": "livebench-reasoning",
+"full_A": 0.3854,
+"full_B": 0.3277,
+"tail_A": 0.4118,
+"tail_B": 0.395,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"7805fdd4-aa25-504b-8de2-6df971c56500": {
+"source": "livebench-reasoning",
+"full_A": 0.4974,
+"full_B": 0.4912,
+"tail_A": 0.7815,
+"tail_B": 0.6975,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"2c753154-c93e-504b-9e3b-209a5f58d805": {
+"source": "livebench-reasoning",
+"full_A": 0.5066,
+"full_B": 0.2568,
+"tail_A": 0.5378,
+"tail_B": 0.6134,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"399f4fc1-1eb0-5d14-a505-fbd98399b34e": {
+"source": "livebench-reasoning",
+"full_A": 0.2735,
+"full_B": 0.2141,
+"tail_A": 0.4958,
+"tail_B": 0.4202,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"d7d8f0bd-8352-56c0-8eb4-34d212a2ad52": {
+"source": "livebench-reasoning",
+"full_A": 0.2618,
+"full_B": 0.2771,
+"tail_A": 0.3109,
+"tail_B": 0.5126,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8332d38f-a65f-5f08-b803-934e334531ba": {
+"source": "livebench-reasoning",
+"full_A": 0.1565,
+"full_B": 0.2521,
+"tail_A": 0.084,
+"tail_B": 0.4538,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a243b087-e171-511c-8d4c-e1f1fadad9d1": {
+"source": "livebench-reasoning",
+"full_A": 0.3792,
+"full_B": 0.4341,
+"tail_A": 0.6975,
+"tail_B": 0.5882,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"c5e2c58a-4f9a-5caf-9c27-1e219d9b6abd": {
+"source": "livebench-reasoning",
+"full_A": 0.3627,
+"full_B": 0.2929,
+"tail_A": 0.6723,
+"tail_B": 0.3445,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"d78a5116-f0a0-5a7b-a461-8f42262cce47": {
+"source": "livebench-reasoning",
+"full_A": 0.6452,
+"full_B": 0.5759,
+"tail_A": 0.8992,
+"tail_B": 0.8235,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"1cc11161-3a95-59a1-aa7b-1406ccf4b9a6": {
+"source": "livebench-reasoning",
+"full_A": 0.193,
+"full_B": 0.1994,
+"tail_A": 0.2269,
+"tail_B": 0.2689,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"3f7b9827-49b7-5d37-b403-6bd2673b96ec": {
+"source": "livebench-reasoning",
+"full_A": 0.2946,
+"full_B": 0.3085,
+"tail_A": 0.521,
+"tail_B": 0.437,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"29da4abd-50bc-5254-bfca-dfbbf7b48daf": {
+"source": "livebench-reasoning",
+"full_A": 0.5556,
+"full_B": 0.6376,
+"tail_A": 0.7143,
+"tail_B": 0.8655,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"bab556f4-ea42-570d-8063-304e5f6c4185": {
+"source": "livebench-reasoning",
+"full_A": 0.3099,
+"full_B": 0.2354,
+"tail_A": 0.5042,
+"tail_B": 0.3109,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"353ff46b-1b33-5152-ac0d-650b0f830fc3": {
+"source": "livebench-reasoning",
+"full_A": 0.2113,
+"full_B": 0.1835,
+"tail_A": 0.2437,
+"tail_B": 0.2605,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"a33481f3-edb0-54f4-89e5-12017561abd0": {
+"source": "livebench-reasoning",
+"full_A": 0.4403,
+"full_B": 0.5733,
+"tail_A": 0.5798,
+"tail_B": 0.6387,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"3a1685e5-509e-503f-b0d3-a23f41c29d46": {
+"source": "livebench-reasoning",
+"full_A": 0.3343,
+"full_B": 0.3271,
+"tail_A": 0.3697,
+"tail_B": 0.3529,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"26a84e53-9faa-5387-8293-e1d3f8589c4e": {
+"source": "livebench-reasoning",
+"full_A": 0.3333,
+"full_B": 0.435,
+"tail_A": 0.3193,
+"tail_B": 0.6134,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"cdc80d94-4fc3-5b62-88fc-167006f3b7bd": {
+"source": "livebench-reasoning",
+"full_A": 0.2747,
+"full_B": 0.4128,
+"tail_A": 0.2353,
+"tail_B": 0.479,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"14c5f015-d741-5cbc-8d42-864b58da36b7": {
+"source": "livebench-reasoning",
+"full_A": 0.4133,
+"full_B": 0.139,
+"tail_A": 0.7731,
+"tail_B": 0.2101,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"295046df-4a28-5894-b61e-70cd586ad52c": {
+"source": "livebench-reasoning",
+"full_A": 0.3144,
+"full_B": 0.4246,
+"tail_A": 0.5546,
+"tail_B": 0.6975,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"7c09b9ef-6dfe-5792-aa35-f4c921519839": {
+"source": "livebench-reasoning",
+"full_A": 0.2653,
+"full_B": 0.2184,
+"tail_A": 0.5882,
+"tail_B": 0.5966,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"7f679934-64f6-5785-aab3-7bb93b453f09": {
+"source": "livebench-reasoning",
+"full_A": 0.2979,
+"full_B": 0.3426,
+"tail_A": 0.605,
+"tail_B": 0.6387,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ed47c678-7393-548d-975e-789595bea2c7": {
+"source": "livebench-reasoning",
+"full_A": 0.4579,
+"full_B": 0.4754,
+"tail_A": 0.5882,
+"tail_B": 0.6975,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ccb5f20e-e712-5464-9c81-224cfe48b2f7": {
+"source": "livebench-reasoning",
+"full_A": 0.3599,
+"full_B": 0.3629,
+"tail_A": 0.6303,
+"tail_B": 0.5294,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"1a7444f1-a4a4-557d-9b20-fe41ee618d4c": {
+"source": "livebench-reasoning",
+"full_A": 0.4028,
+"full_B": 0.4258,
+"tail_A": 0.8319,
+"tail_B": 0.6387,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"f4d82670-344b-5dc0-ae56-2c080407a972": {
+"source": "livebench-reasoning",
+"full_A": 0.2005,
+"full_B": 0.1639,
+"tail_A": 0.2185,
+"tail_B": 0.5126,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"2be73c3d-b9e8-5876-8ec8-a125cc349ab0": {
+"source": "livebench-reasoning",
+"full_A": 0.2974,
+"full_B": 0.25,
+"tail_A": 0.563,
+"tail_B": 0.4874,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"8e81db7a-d39f-5bc0-9b38-7f25d36a7707": {
+"source": "livebench-reasoning",
+"full_A": 0.6425,
+"full_B": 0.528,
+"tail_A": 0.9412,
+"tail_B": 0.6471,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"8e6b18f9-266e-5aae-bbfa-7b06142cca75": {
+"source": "livebench-reasoning",
+"full_A": 0.2767,
+"full_B": 0.2751,
+"tail_A": 0.4286,
+"tail_B": 0.7731,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"36e83498-671a-5edf-be79-24bdb5e568e5": {
+"source": "livebench-reasoning",
+"full_A": 0.2468,
+"full_B": 0.3876,
+"tail_A": 0.6218,
+"tail_B": 0.7059,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f340e79f-aec2-566b-9536-4f4c349e095d": {
+"source": "livebench-reasoning",
+"full_A": 0.2173,
+"full_B": 0.2668,
+"tail_A": 0.3782,
+"tail_B": 0.3866,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a7293376-222f-517a-b998-0ec8994cc227": {
+"source": "livebench-reasoning",
+"full_A": 0.3417,
+"full_B": 0.1424,
+"tail_A": 0.479,
+"tail_B": 0.2017,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"0dbbab50-fb4b-59f5-83a7-883e9e6f53f3": {
+"source": "livebench-reasoning",
+"full_A": 0.1624,
+"full_B": 0.2876,
+"tail_A": 0.2269,
+"tail_B": 0.4454,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"c0209978-acf5-5357-b566-ce5e3df30948": {
+"source": "livebench-reasoning",
+"full_A": 0.3232,
+"full_B": 0.4758,
+"tail_A": 0.3193,
+"tail_B": 0.6134,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"cad61a72-e1b8-5a01-af72-a1e276b66fdd": {
+"source": "livebench-reasoning",
+"full_A": 0.1926,
+"full_B": 0.2239,
+"tail_A": 0.3277,
+"tail_B": 0.3782,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"be6b6818-ae30-57de-9c58-418073c98259": {
+"source": "livebench-reasoning",
+"full_A": 0.2378,
+"full_B": 0.2481,
+"tail_A": 0.5546,
+"tail_B": 0.5042,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"01e1a2ac-06a4-5838-8bbb-b1895dea0b77": {
+"source": "livebench-reasoning",
+"full_A": 0.4095,
+"full_B": 0.4416,
+"tail_A": 0.4286,
+"tail_B": 0.4958,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"6d4c9fdd-712c-5a09-bfa2-7e50ced2b515": {
+"source": "livebench-reasoning",
+"full_A": 0.2473,
+"full_B": 0.3079,
+"tail_A": 0.3613,
+"tail_B": 0.2353,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"d9d2249e-684a-53c7-8183-36f663b1947f": {
+"source": "livebench-reasoning",
+"full_A": 0.4986,
+"full_B": 0.4094,
+"tail_A": 0.6471,
+"tail_B": 0.3529,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"16b5a08a-bfe0-56a6-93a4-cb8e00d61efb": {
+"source": "livebench-reasoning",
+"full_A": 0.25,
+"full_B": 0.2934,
+"tail_A": 0.521,
+"tail_B": 0.5126,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"c3758313-6242-5e0f-b359-84f5028992f5": {
+"source": "livebench-reasoning",
+"full_A": 0.3296,
+"full_B": 0.2402,
+"tail_A": 0.5294,
+"tail_B": 0.3866,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"67bcb178-e185-509d-8917-9390ce37e57d": {
+"source": "livebench-reasoning",
+"full_A": 0.4072,
+"full_B": 0.2892,
+"tail_A": 0.7815,
+"tail_B": 0.5966,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"df042120-17b3-5328-936a-c6c1db94b6bc": {
+"source": "livebench-reasoning",
+"full_A": 0.2081,
+"full_B": 0.4393,
+"tail_A": 0.2353,
+"tail_B": 0.7563,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"561aa423-34b6-5d88-bbd1-011da24ad2b0": {
+"source": "livebench-reasoning",
+"full_A": 0.3264,
+"full_B": 0.4913,
+"tail_A": 0.5714,
+"tail_B": 0.8235,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"fc8e8f7b-7138-5529-9730-6ecc07274f61": {
+"source": "livebench-reasoning",
+"full_A": 0.3608,
+"full_B": 0.4986,
+"tail_A": 0.8067,
+"tail_B": 0.5462,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"8f578704-dffa-57a6-828c-de18fecdf54f": {
+"source": "livebench-reasoning",
+"full_A": 0.3914,
+"full_B": 0.4582,
+"tail_A": 0.6975,
+"tail_B": 0.6807,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"bafda18b-4eaf-5e6a-a895-22ca57fedc2d": {
+"source": "livebench-reasoning",
+"full_A": 0.4345,
+"full_B": 0.4248,
+"tail_A": 0.5462,
+"tail_B": 0.5966,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"669f40bb-c901-54f2-9397-395c8759a999": {
+"source": "livebench-reasoning",
+"full_A": 0.3096,
+"full_B": 0.3308,
+"tail_A": 0.395,
+"tail_B": 0.6891,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a1259c5f-3a11-578e-88ef-58a9a7986652": {
+"source": "livebench-reasoning",
+"full_A": 0.2961,
+"full_B": 0.2833,
+"tail_A": 0.5714,
+"tail_B": 0.5042,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"f2893256-1328-58fe-b1a1-97cfbce72ce8": {
+"source": "livebench-reasoning",
+"full_A": 0.283,
+"full_B": 0.3603,
+"tail_A": 0.395,
+"tail_B": 0.6471,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"52496015-9fbb-5fa4-a1e0-0ca8c032c398": {
+"source": "livebench-reasoning",
+"full_A": 0.349,
+"full_B": 0.3764,
+"tail_A": 0.4286,
+"tail_B": 0.4538,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"6dcc9ad7-2f3b-5dae-be24-9080b9ad7973": {
+"source": "livebench-reasoning",
+"full_A": 0.3457,
+"full_B": 0.5409,
+"tail_A": 0.5966,
+"tail_B": 0.6891,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5c0d0e45-eb3f-5c6a-81ef-81fd39df82a9": {
+"source": "livebench-reasoning",
+"full_A": 0.3524,
+"full_B": 0.4201,
+"tail_A": 0.5126,
+"tail_B": 0.6303,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"e0afc8ce-4f42-5202-80af-837ab58494ed": {
+"source": "livebench-reasoning",
+"full_A": 0.2654,
+"full_B": 0.1198,
+"tail_A": 0.6303,
+"tail_B": 0.2521,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"1d386520-c565-56b5-8bec-abb2a0c1f2e6": {
+"source": "livebench-reasoning",
+"full_A": 0.4358,
+"full_B": 0.2054,
+"tail_A": 0.7311,
+"tail_B": 0.2437,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"e49c100d-761c-5b04-8145-e94fbc847864": {
+"source": "livebench-reasoning",
+"full_A": 0.4264,
+"full_B": 0.3629,
+"tail_A": 0.6975,
+"tail_B": 0.7143,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"c48c7648-83e9-5c9c-b433-14752a85bf4f": {
+"source": "livebench-reasoning",
+"full_A": 0.3476,
+"full_B": 0.3279,
+"tail_A": 0.3613,
+"tail_B": 0.3613,
+"pick_full": "B",
+"pick_tail": null
+},
+"df6b6a83-8215-5929-8c20-74c8a10de2f6": {
+"source": "livebench-reasoning",
+"full_A": 0.3794,
+"full_B": 0.3498,
+"tail_A": 0.4622,
+"tail_B": 0.5042,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"10a4153b-efca-565a-8b13-7e34aba0f30c": {
+"source": "livebench-reasoning",
+"full_A": 0.248,
+"full_B": 0.3976,
+"tail_A": 0.3866,
+"tail_B": 0.4202,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"9b0d8cfb-f165-5bcd-9a35-3f9cff879a80": {
+"source": "livebench-reasoning",
+"full_A": 0.5101,
+"full_B": 0.3958,
+"tail_A": 0.8235,
+"tail_B": 0.7563,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"00ae0e35-2a54-54e7-aaa3-e3d5ee73281f": {
+"source": "livebench-reasoning",
+"full_A": 0.1286,
+"full_B": 0.2555,
+"tail_A": 0.2269,
+"tail_B": 0.3361,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"138ece2f-4192-54c3-8d54-0a61b954bc13": {
+"source": "livebench-reasoning",
+"full_A": 0.1775,
+"full_B": 0.3636,
+"tail_A": 0.2773,
+"tail_B": 0.605,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"cb11ff94-e716-5055-9d63-09b6c2cc65b4": {
+"source": "livebench-reasoning",
+"full_A": 0.3333,
+"full_B": 0.2864,
+"tail_A": 0.6639,
+"tail_B": 0.3866,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c4531594-062b-5516-b784-66936230d6e8": {
+"source": "livebench-reasoning",
+"full_A": 0.4069,
+"full_B": 0.4202,
+"tail_A": 0.5042,
+"tail_B": 0.4622,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"5c63211c-b04e-591b-a102-a55ac8793816": {
+"source": "livebench-reasoning",
+"full_A": 0.3562,
+"full_B": 0.3873,
+"tail_A": 0.5714,
+"tail_B": 0.6218,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"32d05d76-f530-51da-b722-7a780136628f": {
+"source": "livebench-reasoning",
+"full_A": 0.321,
+"full_B": 0.3054,
+"tail_A": 0.6303,
+"tail_B": 0.4706,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"01e7f689-32d4-53b7-a05b-32cbc6807a7c": {
+"source": "livebench-reasoning",
+"full_A": 0.3085,
+"full_B": 0.4519,
+"tail_A": 0.4286,
+"tail_B": 0.5462,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"6486c18c-0e36-56c0-b62d-4aa97efa69f7": {
+"source": "livebench-reasoning",
+"full_A": 0.3966,
+"full_B": 0.2559,
+"tail_A": 0.5966,
+"tail_B": 0.2605,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"4626f382-2aa2-5ac1-9c74-76185f48c6ad": {
+"source": "livebench-reasoning",
+"full_A": 0.3712,
+"full_B": 0.3996,
+"tail_A": 0.6387,
+"tail_B": 0.7983,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"ad74d384-df3b-5255-ac08-b1947e40b97e": {
+"source": "livebench-reasoning",
+"full_A": 0.3734,
+"full_B": 0.3592,
+"tail_A": 0.7899,
+"tail_B": 0.8151,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"6ab00107-92e5-526a-96fd-018e71261e9f": {
+"source": "livebench-reasoning",
+"full_A": 0.3786,
+"full_B": 0.25,
+"tail_A": 0.4202,
+"tail_B": 0.2605,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"428b2643-139f-52e0-aa84-ceeb4375712d": {
+"source": "livebench-reasoning",
+"full_A": 0.5371,
+"full_B": 0.4857,
+"tail_A": 0.7563,
+"tail_B": 0.7395,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"f7d658fc-22ea-53c1-b1a2-4df8ace2aedf": {
+"source": "livebench-reasoning",
+"full_A": 0.4197,
+"full_B": 0.4383,
+"tail_A": 0.605,
+"tail_B": 0.7059,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"d8e795e2-27e7-51f7-bf16-4e00e7accd9f": {
+"source": "livebench-reasoning",
+"full_A": 0.3168,
+"full_B": 0.2774,
+"tail_A": 0.4538,
+"tail_B": 0.2857,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"e4dcf6d6-e316-52d1-9723-b90da5dd862b": {
+"source": "livebench-reasoning",
+"full_A": 0.5623,
+"full_B": 0.3291,
+"tail_A": 0.7899,
+"tail_B": 0.3866,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"77acd9dc-41c9-55cf-b1ff-a5fd5b20bfd8": {
+"source": "livebench-reasoning",
+"full_A": 0.3698,
+"full_B": 0.5224,
+"tail_A": 0.4202,
+"tail_B": 0.6975,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"f1bcbe72-89fb-5ff2-bf3c-bf5383c4f4b6": {
+"source": "livebench-reasoning",
+"full_A": 0.4759,
+"full_B": 0.379,
+"tail_A": 0.7815,
+"tail_B": 0.6891,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"ccb99d7c-3aca-5501-bfe5-66738a394278": {
+"source": "livebench-reasoning",
+"full_A": 0.2226,
+"full_B": 0.2372,
+"tail_A": 0.2857,
+"tail_B": 0.4286,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"562ccbaa-58a6-5c20-9202-1838ceb98811": {
+"source": "livebench-reasoning",
+"full_A": 0.5268,
+"full_B": 0.4241,
+"tail_A": 0.8067,
+"tail_B": 0.563,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"150d1bd0-115e-5e13-999a-4e0835674582": {
+"source": "livebench-reasoning",
+"full_A": 0.2609,
+"full_B": 0.1962,
+"tail_A": 0.395,
+"tail_B": 0.2017,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"a7743898-29c2-52f0-9065-c9ea19b630dd": {
+"source": "livebench-reasoning",
+"full_A": 0.2588,
+"full_B": 0.4509,
+"tail_A": 0.3109,
+"tail_B": 0.7311,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a0de8a56-5c4a-5e4a-9420-441005c375b1": {
+"source": "livebench-reasoning",
+"full_A": 0.3523,
+"full_B": 0.3458,
+"tail_A": 0.5378,
+"tail_B": 0.5798,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"e159e15e-d998-57e6-a636-b4624642585b": {
+"source": "livebench-reasoning",
+"full_A": 0.4113,
+"full_B": 0.3514,
+"tail_A": 0.5882,
+"tail_B": 0.521,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"7a2a5167-8e15-50ff-b984-335d814cc77d": {
+"source": "livebench-reasoning",
+"full_A": 0.4136,
+"full_B": 0.3354,
+"tail_A": 0.6471,
+"tail_B": 0.4118,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"3ba5c8c5-148b-5e2a-a8ca-4a7e4fded997": {
+"source": "livebench-reasoning",
+"full_A": 0.3356,
+"full_B": 0.4815,
+"tail_A": 0.4706,
+"tail_B": 0.6555,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"3611a023-f92f-5ef4-940d-99a14cf280e9": {
+"source": "livebench-reasoning",
+"full_A": 0.2436,
+"full_B": 0.3651,
+"tail_A": 0.395,
+"tail_B": 0.437,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"91cd748e-db11-5764-8727-34ef39a9594f": {
+"source": "livebench-reasoning",
+"full_A": 0.3426,
+"full_B": 0.3238,
+"tail_A": 0.6471,
+"tail_B": 0.5966,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"4a3d7d7a-61f7-5b18-92a0-4fc16cc69fbb": {
+"source": "livebench-reasoning",
+"full_A": 0.5108,
+"full_B": 0.2213,
+"tail_A": 0.6387,
+"tail_B": 0.2437,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"b706543e-e966-57a8-9708-be90ff13312b": {
+"source": "livebench-reasoning",
+"full_A": 0.3672,
+"full_B": 0.2339,
+"tail_A": 0.7059,
+"tail_B": 0.4118,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c4da31be-6fe6-5c9a-bdf8-2dfd8f2884ef": {
+"source": "livebench-reasoning",
+"full_A": 0.4936,
+"full_B": 0.2774,
+"tail_A": 0.6134,
+"tail_B": 0.3529,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"6efc8c4d-df53-5758-b3b1-988604fa35af": {
+"source": "livebench-reasoning",
+"full_A": 0.3601,
+"full_B": 0.332,
+"tail_A": 0.7143,
+"tail_B": 0.7647,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"773db662-deac-5922-b0e5-dd5715594a16": {
+"source": "livebench-reasoning",
+"full_A": 0.3961,
+"full_B": 0.5359,
+"tail_A": 0.4706,
+"tail_B": 0.6471,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"8fff8d8a-7088-5eb2-a305-c4facbcfd22c": {
+"source": "livebench-reasoning",
+"full_A": 0.316,
+"full_B": 0.2931,
+"tail_A": 0.437,
+"tail_B": 0.4538,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"adec78c1-2733-577d-bbb9-fa5ba72cd85f": {
+"source": "livebench-reasoning",
+"full_A": 0.4094,
+"full_B": 0.4124,
+"tail_A": 0.7059,
+"tail_B": 0.6975,
+"pick_full": "A",
+"pick_tail": "B"
+},
+"49707e65-4a66-56ed-9175-8ad3cba09f5d": {
+"source": "livebench-reasoning",
+"full_A": 0.4769,
+"full_B": 0.3189,
+"tail_A": 0.6471,
+"tail_B": 0.521,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"56a1fdbb-c4ca-5626-851c-aae7e876e72a": {
+"source": "livebench-reasoning",
+"full_A": 0.313,
+"full_B": 0.2734,
+"tail_A": 0.4454,
+"tail_B": 0.3361,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"94fbd28e-b67a-5444-8d45-5f27ac3d3d02": {
+"source": "livebench-reasoning",
+"full_A": 0.1652,
+"full_B": 0.1484,
+"tail_A": 0.3109,
+"tail_B": 0.4034,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"23d52920-6399-512a-a040-a8c27817c92f": {
+"source": "livebench-reasoning",
+"full_A": 0.2642,
+"full_B": 0.2176,
+"tail_A": 0.4538,
+"tail_B": 0.4958,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"82e65bbd-1ecf-51e4-9eb1-db5c957d7f4b": {
+"source": "livecodebench",
+"full_A": 0.45,
+"full_B": 0.3924,
+"tail_A": 0.479,
+"tail_B": 0.3866,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"100c98a6-0077-5ccd-bcee-5d507aba8a35": {
+"source": "livecodebench",
+"full_A": 0.6032,
+"full_B": 0.5652,
+"tail_A": 0.6032,
+"tail_B": 0.5652,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"60479e16-f175-5268-8d7b-cf0effbeaeb6": {
+"source": "livecodebench",
+"full_A": 0.4519,
+"full_B": 0.5088,
+"tail_A": 0.4622,
+"tail_B": 0.5088,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"3df69193-bfc2-5941-b0d6-103eb292aa76": {
+"source": "livecodebench",
+"full_A": 0.369,
+"full_B": 0.637,
+"tail_A": 0.369,
+"tail_B": 0.6975,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"e4b55dd8-fbc7-5b24-94e6-fed411aa78e7": {
+"source": "livecodebench",
+"full_A": 0.3265,
+"full_B": 0.4237,
+"tail_A": 0.3265,
+"tail_B": 0.4237,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"0c330e4b-97db-5a89-a2c2-7513ec918421": {
+"source": "livecodebench",
+"full_A": 0.5455,
+"full_B": 0.4,
+"tail_A": 0.5455,
+"tail_B": 0.4,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"857131ea-e0ef-517b-9f31-996edf4dc832": {
+"source": "livecodebench",
+"full_A": 0.7826,
+"full_B": 0.6061,
+"tail_A": 0.7826,
+"tail_B": 0.6061,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"ea2d1f98-91c1-5ffb-bafa-31e0928065e0": {
+"source": "livecodebench",
+"full_A": 0.3814,
+"full_B": 0.5231,
+"tail_A": 0.3814,
+"tail_B": 0.5462,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"46a3d4d9-c5cf-5cb1-9fbb-86c314347f6f": {
+"source": "livecodebench",
+"full_A": 0.5185,
+"full_B": 0.5758,
+"tail_A": 0.5185,
+"tail_B": 0.5758,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"a7f0a43a-a51d-54ad-a31f-e63d731b414b": {
+"source": "livecodebench",
+"full_A": 0.5789,
+"full_B": 0.4706,
+"tail_A": 0.5789,
+"tail_B": 0.4706,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"548ec6a2-d244-5724-b5c3-946285ed13c3": {
+"source": "livecodebench",
+"full_A": 0.5821,
+"full_B": 0.4877,
+"tail_A": 0.5714,
+"tail_B": 0.4958,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"0733e950-b012-5211-9342-323949691a87": {
+"source": "livecodebench",
+"full_A": 0.3529,
+"full_B": 0.2979,
+"tail_A": 0.3529,
+"tail_B": 0.2979,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"107ade41-859a-5dfb-8bd4-3b3257b8b989": {
+"source": "livecodebench",
+"full_A": 0.3448,
+"full_B": 0.377,
+"tail_A": 0.3448,
+"tail_B": 0.377,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"dd139afe-7e64-5ecf-a4bf-7dc016778bf8": {
+"source": "livecodebench",
+"full_A": 0.25,
+"full_B": 0.3175,
+"tail_A": 0.25,
+"tail_B": 0.3175,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"493c4e3e-8287-53b2-9a76-c6684e734ad0": {
+"source": "livecodebench",
+"full_A": 0.3846,
+"full_B": 0.1017,
+"tail_A": 0.3846,
+"tail_B": 0.1017,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"5718cf3d-a1a8-5503-85dd-f58b8a7fac4d": {
+"source": "livecodebench",
+"full_A": 0.3333,
+"full_B": 0.5309,
+"tail_A": 0.3333,
+"tail_B": 0.5309,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5227ee30-68aa-5bc1-b8bf-90164d780399": {
+"source": "livecodebench",
+"full_A": 0.3333,
+"full_B": 0.3421,
+"tail_A": 0.3333,
+"tail_B": 0.3421,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"d6cea804-d883-5096-8ec3-e9356ffc8a31": {
+"source": "livecodebench",
+"full_A": 0.2143,
+"full_B": 0.1529,
+"tail_A": 0.2143,
+"tail_B": 0.1529,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"57b3a50f-ce4b-5620-8f48-7196a0621301": {
+"source": "livecodebench",
+"full_A": 0.5667,
+"full_B": 0.7073,
+"tail_A": 0.5667,
+"tail_B": 0.7073,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"7bdca284-3957-5a99-ab5f-52b2081d184d": {
+"source": "livecodebench",
+"full_A": 0.5608,
+"full_B": 0.6443,
+"tail_A": 0.5714,
+"tail_B": 0.6723,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"1cf3ba1c-373e-5629-9a9e-b34e7fdc1d52": {
+"source": "livecodebench",
+"full_A": 0.6296,
+"full_B": 0.5875,
+"tail_A": 0.6296,
+"tail_B": 0.5875,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"c5d13fd8-9d91-5e82-9ac9-3d5b372ea856": {
+"source": "livecodebench",
+"full_A": 0.5741,
+"full_B": 0.5769,
+"tail_A": 0.5741,
+"tail_B": 0.5769,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"0437ca17-8032-5d11-9632-d30502b67ce7": {
+"source": "livecodebench",
+"full_A": 0.0323,
+"full_B": 0.2,
+"tail_A": 0.0323,
+"tail_B": 0.2,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"d39cb716-d877-573a-8f6a-df4150c7ef0a": {
+"source": "livecodebench",
+"full_A": 0.1733,
+"full_B": 0.2692,
+"tail_A": 0.1733,
+"tail_B": 0.2692,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"5b3b51e9-36f5-535e-998e-6f9a5e677875": {
+"source": "livecodebench",
+"full_A": 0.4507,
+"full_B": 0.4107,
+"tail_A": 0.4507,
+"tail_B": 0.4107,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"04a6b0ff-7e1d-5f39-b615-7e379aa1864a": {
+"source": "livecodebench",
+"full_A": 0.6667,
+"full_B": 0.4886,
+"tail_A": 0.6667,
+"tail_B": 0.4886,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"58ee7000-47a1-54d6-9857-77d0eaa3a4b7": {
+"source": "livecodebench",
+"full_A": 0.1837,
+"full_B": 0.0784,
+"tail_A": 0.1837,
+"tail_B": 0.0784,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"aa39d712-54ea-5d35-96d6-eb187ed95891": {
+"source": "livecodebench",
+"full_A": 0.5126,
+"full_B": 0.4118,
+"tail_A": 0.5126,
+"tail_B": 0.4622,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"1c3fccb4-012e-5156-9103-ab835de77625": {
+"source": "livecodebench",
+"full_A": 0.375,
+"full_B": 0.3258,
+"tail_A": 0.375,
+"tail_B": 0.3258,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"8d50b1f0-a7fa-5134-bd78-b2aedd536122": {
+"source": "livecodebench",
+"full_A": 0.495,
+"full_B": 0.5604,
+"tail_A": 0.495,
+"tail_B": 0.5604,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"377f8d5c-8ab3-5e42-b36d-bea220b19ac3": {
+"source": "livecodebench",
+"full_A": 0.2346,
+"full_B": 0.2,
+"tail_A": 0.2346,
+"tail_B": 0.2,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"883785df-990c-51ce-894a-c9f5f2952750": {
+"source": "livecodebench",
+"full_A": 0.5691,
+"full_B": 0.6395,
+"tail_A": 0.5378,
+"tail_B": 0.6303,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"1ffd3127-ed25-5ab3-b793-ba82e8bbfbe0": {
+"source": "livecodebench",
+"full_A": 0.15,
+"full_B": 0.1833,
+"tail_A": 0.15,
+"tail_B": 0.1833,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"9d58ec02-1517-5f49-8e7b-cbaa8cb5ad07": {
+"source": "livecodebench",
+"full_A": 0.4937,
+"full_B": 0.5645,
+"tail_A": 0.4937,
+"tail_B": 0.5645,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"745f9340-63fd-527b-b707-126f38ebb096": {
+"source": "livecodebench",
+"full_A": 0.4189,
+"full_B": 0.413,
+"tail_A": 0.4189,
+"tail_B": 0.4622,
+"pick_full": "B",
+"pick_tail": "A"
+},
+"7467b7ba-5ce1-5dee-a5a4-160070585dad": {
+"source": "livecodebench",
+"full_A": 0.6154,
+"full_B": 0.6389,
+"tail_A": 0.6154,
+"tail_B": 0.6389,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"00176ef4-146c-53e1-8328-d349fb7d0ea3": {
+"source": "livecodebench",
+"full_A": 0.5472,
+"full_B": 0.3509,
+"tail_A": 0.5472,
+"tail_B": 0.3509,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"4ae23f71-e3fa-507e-b892-50943390d857": {
+"source": "livecodebench",
+"full_A": 0.3509,
+"full_B": 0.3478,
+"tail_A": 0.3509,
+"tail_B": 0.3478,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"5b5bd25b-3f2d-5ffc-9514-4464c551a497": {
+"source": "livecodebench",
+"full_A": 0.6,
+"full_B": 0.5149,
+"tail_A": 0.6,
+"tail_B": 0.5149,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"23913c97-eb0c-5740-b0ea-d89af8741023": {
+"source": "livecodebench",
+"full_A": 0.5764,
+"full_B": 0.5437,
+"tail_A": 0.5882,
+"tail_B": 0.5798,
+"pick_full": "B",
+"pick_tail": "B"
+},
+"310930bc-03d8-5dc0-b030-0e02ba61b8b9": {
+"source": "livecodebench",
+"full_A": 0.4786,
+"full_B": 0.4867,
+"tail_A": 0.4786,
+"tail_B": 0.4867,
+"pick_full": "A",
+"pick_tail": "A"
+},
+"0ca7d4e7-aa30-589d-8379-693de96fa461": {
+"source": "livecodebench",
+"full_A": 0.2778,
+"full_B": 0.2697,
+"tail_A": 0.2778,
+"tail_B": 0.2697,
+"pick_full": "B",
+"pick_tail": "B"
+}
+}

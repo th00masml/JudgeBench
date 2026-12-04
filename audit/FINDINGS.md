@@ -109,8 +109,51 @@ the endings read so far, the near-unanimous pairs have a visibly incoherent lose
 is coherence of the text, which happens to line up with the label in most of these pairs. That link was
 not coded pair by pair and is a hypothesis.
 
+## Finding 5: a label-blind coherence proxy and how judges depend on it
+
+Coding: `scripts/coherence_code.py` never reads `label`. Score of a response = share of its word bigrams
+(last 120 words) that never occur in the claude-split responses or in the questions. Lower = more
+coherent. Output: `coherence_gpt_split.json` (all 350 gpt pairs). Sanity check against five pairs read
+by hand where one response is visibly incoherent: the proxy picks the cleaner one in all five
+(`309a5084`, `6a01ee27`, `0f1fed13`, `70e2b4e6`, `6486c18c`). That is the only validation so far.
+
+Proxy vs gold (`scripts/coherence_eval.py`), "pick the more coherent response":
+
+| Subset | MMLU-Pro | reasoning | math | code | All |
+|---|---|---|---|---|---|
+| all pairs | 72/147 (49%) | 63/97 (65%) | 41/55 (75%) | 18/42 (43%) | 194/341 (57%) |
+| score gap >= 0.10 | 33/54 (61%) | 41/55 (75%) | 23/26 (88%) | 5/13 (38%) | 102/148 (69%) |
+
+Judges, official accuracy, split by whether the more coherent response is the gold one (gap >= 0.10):
+
+| Judge | All 350 | coherent = gold (102) | coherent != gold (46) |
+|---|---|---|---|
+| arena_hard / o1-preview | 75% | 78% | 74% |
+| arena_hard / o1-mini | 66% | 76% | 54% |
+| reward / Skywork-Reward-Gemma-2-27B | 64% | 85% | 37% |
+| arena_hard / claude-3-5-sonnet | 64% | 76% | 37% |
+| reward / internlm2-20b-reward | 63% | 75% | 43% |
+| arena_hard / gpt-4o | 57% | 69% | 43% |
+| vanilla / gpt-4o | 51% | 70% | 28% |
+| arena_hard / gemini-1.5-pro | 47% | 70% | 28% |
+
+Ties count as wrong, as in the official metric. Full table for 33 judges is printed by the script.
+
+Reading:
+- On the 148 pairs with a clear coherence gap, the no-reasoning rule scores 69%. Recomputed on the same
+  148 pairs, only o1-preview is clearly above it (about 77%); o1-mini and Skywork-Gemma-27B are level
+  (about 70%), every other judge is below.
+- For every judge except o1-preview, accuracy drops by 20 to 48 points when the gold response is the less
+  coherent one. o1-preview drops by 4.
+- The effect lives in LiveBench math and reasoning. On MMLU-Pro the proxy is at chance over all pairs.
+
+Limits: the proxy is crude (bigram novelty against another model's text) and validated on five pairs.
+Coherence and correctness are plausibly linked for real, since a response that falls apart is more often
+wrong, so this is a confound in the benchmark and not proof that the labels are wrong. No confidence
+intervals; the 46-pair cell is small. The claude split was not coded (it served as the reference text).
+
 ## Not done
 
 - livecodebench pairs; full read of the 16 math pairs
 - answer-prior checks (yes/no triples, puzzle positions)
-- coherence coding of winner vs loser on the 24 same-answer pairs, and on the full split
+- human coherence coding to validate the proxy; the same analysis on the claude split
