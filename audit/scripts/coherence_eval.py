@@ -33,6 +33,7 @@ res = []
 for f in sorted(glob.glob(os.path.join(outdir, '*response_model=%s,*.jsonl' % model))):
     name = f.split('judge_name=')[1].replace('.jsonl', '').replace(',judge_model=', ' / ')
     ok = n = ag = dec = 0; s = {(t, g): [0, 0] for t in (0, 1) for g in (0, 1)}
+    assert {json.loads(l)['pair_id'] for l in open(f)} == set(gold), 'judge file does not cover the split: ' + f
     for l in open(f):
         p = json.loads(l); k = p['pair_id']; v = coh[k]; j = net(p); n += 1; ok += j == gold[k]
         cp = v['pick_tail']

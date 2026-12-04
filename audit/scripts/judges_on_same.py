@@ -19,6 +19,7 @@ def cnt(ps):
 rows = []
 for f in sorted(glob.glob(os.path.join(outdir, '*response_model=gpt-4o-2024-05-13*.jsonl'))):
     ps = [json.loads(l) for l in open(f)]
+    assert len(ps) == 350 and len({p['pair_id'] for p in ps}) == 350, 'judge file does not cover the split: ' + f
     name = f.split('judge_name=')[1].replace('.jsonl', '').replace(',judge_model=', ' / ')
     s = [p for p in ps if p['pair_id'][:8] in same]
     lb = [p for p in ps if p['pair_id'][:8] not in same and p['source'] in ('livebench-reasoning', 'livebench-math')]

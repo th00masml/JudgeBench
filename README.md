@@ -31,6 +31,11 @@ python3 audit/scripts/coherence_code.py "$D/dataset=judgebench,response_model=gp
     "$D/dataset=judgebench,response_model=claude-3-5-sonnet-20240620.jsonl" audit/coherence_gpt_split.json
 python3 audit/scripts/coherence_eval.py "$D/dataset=judgebench,response_model=gpt-4o-2024-05-13.jsonl" \
     audit/coherence_gpt_split.json upstream/outputs
+# claude split (Finding 6): the reference is the same file, which switches on leave-one-pair-out
+python3 audit/scripts/coherence_code.py "$D/dataset=judgebench,response_model=claude-3-5-sonnet-20240620.jsonl" \
+    "$D/dataset=judgebench,response_model=claude-3-5-sonnet-20240620.jsonl" audit/coherence_claude_split.json
+python3 audit/scripts/coherence_eval.py "$D/dataset=judgebench,response_model=claude-3-5-sonnet-20240620.jsonl" \
+    audit/coherence_claude_split.json upstream/outputs
 ```
 
 Python 3, standard library only.
