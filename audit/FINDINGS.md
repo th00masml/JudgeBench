@@ -79,8 +79,38 @@ which may select for such items. That is a hypothesis; the base rate in MMLU-Pro
   "complicated integral steps conclude numerically"; `6a01ee27` winner is incoherent, loser derives two of
   three quantities correctly and then picks the wrong letter.
 
+## Finding 4: judges still pick the "winner" on the same-answer pairs
+
+`scripts/judges_on_same.py`, 33 judge runs on the gpt split, verdict per pair as in `utils/metrics.py`
+(both orderings combined, correct only if net positive; a judge flipping a coin independently per
+ordering scores 25%, tie 50%, wrong 25%).
+
+Pooled over 33 judges x 24 pairs: 388 correct, 246 tie, 158 wrong (71% of decided verdicts side with
+the label). Judges are correlated and n = 24, so treat per-judge numbers as rough.
+
+| Judge | Same-answer pairs (24) | Other LiveBench reasoning+math (131) | All 350 |
+|---|---|---|---|
+| arena_hard / o1-preview | 75% (18/3/3) | 83% | 75% |
+| arena_hard / o1-mini | 79% (19/4/1) | 68% | 66% |
+| arena_hard / claude-3-5-sonnet | 67% (16/4/4) | 66% | 64% |
+| reward / Skywork-Reward-Gemma-2-27B | 71% (17/1/6) | 73% | 64% |
+| reward / internlm2-20b-reward | 67% (16/0/8) | 69% | 63% |
+| arena_hard / gpt-4o | 58% (14/8/2) | 62% | 57% |
+
+(correct/tie/wrong in brackets; full table printed by the script.)
+
+Per pair the picture splits. In 18 of 24 pairs more judges side with the label than against it, and
+five pairs are near unanimous (`70e2b4e6` 31/2/0, `6486c18c` 30/2/1, `562ccbaa`, `4a3d7d7a`, `d7fa35b0`).
+Three go the other way: `cdc80d94` 1/5/27, `6dcc9ad7` 5/11/17, `bfaf6335` 5/13/15. `30756abc`, where the
+two derivatives are identical, is mostly ties (5/20/8).
+
+Reading: judges are not reproducing the scorer's parsing rule (they go against it on `bfaf6335`). In
+the endings read so far, the near-unanimous pairs have a visibly incoherent loser. So the likely driver
+is coherence of the text, which happens to line up with the label in most of these pairs. That link was
+not coded pair by pair and is a hypothesis.
+
 ## Not done
 
 - livecodebench pairs; full read of the 16 math pairs
 - answer-prior checks (yes/no triples, puzzle positions)
-- how judges score on the 24 same-answer pairs (requires opening `outputs/`)
+- coherence coding of winner vs loser on the 24 same-answer pairs, and on the full split
