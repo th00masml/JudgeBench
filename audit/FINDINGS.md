@@ -1,0 +1,86 @@
+# JudgeBench raw-row audit, pass 1
+
+Data: `ScalerLab/JudgeBench`, `data/*.jsonl` (gpt split 350 pairs, claude split 270). Not copied here;
+every script takes the JSONL path as an argument. Judge outputs (`outputs/`) were not opened.
+
+Sample: 100 pairs from the gpt split, stratified by source (`dev_ids_gpt_split.json`, seed in
+`scripts/sample.py`): 44 MMLU-Pro, 28 livebench-reasoning, 16 livebench-math, 12 livecodebench.
+
+## What was actually read
+
+| Family | Sampled | How it was read |
+|---|---|---|
+| MMLU-Pro | 44 | question, options where needed, ending of both responses |
+| livebench-reasoning | 28 | extracted final answers of both responses, full endings for suspicious pairs |
+| livebench-math | 16 | one pair in full; the rest only through the whole-split checks below |
+| livecodebench | 12 | not read; correctness needs the hidden tests |
+
+So the manual part covers 72 pairs properly. Correctness of the gold was checked by hand only
+where it was cheap (most MMLU-Pro items, a few math items). No puzzle was re-solved.
+
+## Finding 1: pairs where winner and loser give the same final answer (gpt split only)
+
+`scripts/same.py` extracts the final answer of each response (letter string, bold answer, `\boxed{}`).
+
+| Split | Family | Pairs | Same final answer | Unparsed |
+|---|---|---|---|---|
+| gpt | MMLU-Pro | 154 | 1 | 5 |
+| gpt | livebench-reasoning | 98 | 11 | 0 |
+| gpt | livebench-math | 56 | 12 | 11 |
+| claude | MMLU-Pro | 154 | 0 | 0 |
+| claude | livebench-reasoning | 51 | 0 | 5 |
+| claude | livebench-math | 34 | 0 | 5 |
+
+24 of 308 non-code gpt pairs (7.8%), 23 of 154 LiveBench pairs (15%). All 24 endings were read
+(`scripts/tails.py`). In these pairs the label does not separate a right answer from a wrong one.
+It separates two responses with the same answer by how the source scorer parsed them:
+
+- letter string of a different length: `CCCCC` wins over `CCCCCC`, `EEEEE` over `EEEEEEE`, `CCCCC` over `CCCC` (8 pairs;
+  in `bfaf6335` a 4-letter `EEEE` wins over `EEEEEE`, so the scorer rule is not simply "exactly five")
+- text or an empty `****` after the bold answer, or the literal word `**bold**` before it
+- no visible difference at all: `82a6f9e6` (both `\boxed{264.5}`), `30756abc` (same derivative, different
+  LaTeX spacing), `295046df` and `562ccbaa` (both end with the same `***N***`), `a42d3d72`, `d7fa35b0`,
+  `f3d9764d` (both end with the same five letters). Cause not established.
+
+Pair ids are printed by `same.py`.
+
+## Finding 2: a format rule predicts the gold without solving anything
+
+`scripts/cues.py`, rule fixed before looking at the full split: on "duplicate that letter five times"
+prompts, pick the response whose final letter run has exactly 5 letters.
+
+| Split | Prompts | Rule fires | Picks gold |
+|---|---|---|---|
+| gpt | 189 | 45 | 36 (80%) |
+| claude | 169 | 5 | 5 (100%) |
+
+Other rules: "shorter response" picks gold 45 to 59% depending on family (weak). "Bold answer is the
+last thing in the response" on reasoning pairs: 14/20 gpt, 7/9 claude.
+
+No significance tests yet, and the rules were not combined into one predictor.
+
+## Finding 3: MMLU-Pro items with more than one defensible option
+
+Among the 44 sampled MMLU-Pro pairs, the loser picked an option that is also correct:
+
+- `122e221d` universalizing religions: (A) Christianity and Buddhism is gold, (E) Islam and Sikhism is
+  equally valid. Both responses say so and break the tie differently.
+- `9536d58f` "which statement is incorrect": gold (B), but (C), (D), (E) are false statements too.
+- `faba206f` "not used to assess malingering": gold (I), but (D) GATB, (C) BDI qualify as well.
+- weaker: `803e5d58` (C and I both true), `2328c85f` (euphotic vs neritic).
+
+3 clear and 2 debatable out of 44. Pairs are built from questions where samples of one model disagree,
+which may select for such items. That is a hypothesis; the base rate in MMLU-Pro was not measured.
+
+## Other observations (not quantified)
+
+- gpt-split responses often degrade into incoherent text near the end; the claude split far less.
+- The label follows the final parsed string, not the reasoning: `d2b16371` winner reaches (D) with
+  "complicated integral steps conclude numerically"; `6a01ee27` winner is incoherent, loser derives two of
+  three quantities correctly and then picks the wrong letter.
+
+## Not done
+
+- livecodebench pairs; full read of the 16 math pairs
+- answer-prior checks (yes/no triples, puzzle positions)
+- how judges score on the 24 same-answer pairs (requires opening `outputs/`)
