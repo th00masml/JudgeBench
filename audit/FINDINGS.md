@@ -174,6 +174,44 @@ The proxy was not validated by reading on this split.
 So the coherence confound is mainly a property of the gpt split, where responses often fall apart near
 the end. Findings 1, 2 and 5 should be reported per split, not for JudgeBench as a whole.
 
+## Finding 7: removing the confound does not change the judge ranking
+
+`scripts/ranking.py`, gpt split, 33 judge runs, pair-level bootstrap (2000 resamples, seed 0).
+
+- V0: official accuracy on all 350 pairs
+- V1: the 24 same-answer pairs removed (326)
+- V2: V1, then the mean of accuracy on "coherent = gold" (175) and "coherent != gold" (142) pairs
+- V3: like V2, only pairs with a coherence gap >= 0.10 (90 and 44)
+
+| Judge | V0 acc, rank [95% CI] | V1 | V2 | V3 |
+|---|---|---|---|---|
+| o1-preview | 75, #1 [1-1] | 75, #1 | 75, #1 | 76, #1 [1-2] |
+| o1-mini | 66, #2 [2-7] | 65, #2 | 64, #2 | 65, #2 [2-10] |
+| claude-3-5-sonnet | 64, #3 [2-8] | 64, #3 | 63, #3 | 57, #9 [3-17] |
+| Skywork-Reward-Gemma-2-27B | 64, #4 [2-7] | 64, #4 | 63, #4 | 62, #5 [2-11] |
+| internlm2-20b-reward | 63, #5 [2-9] | 63, #5 | 63, #5 | 59, #7 [2-15] |
+| CompassJudger-1-32B | 62, #6 [2-9] | 63, #6 | 63, #6 | 63, #4 [2-11] |
+| Skywork-Reward-Llama-3.1-8B | 62, #7 [3-9] | 63, #7 | 63, #7 | 61, #6 [2-13] |
+| gpt-4o (arena_hard) | 57, #12 [7-15] | 56, #12 | 56, #12 | 55, #11 [4-19] |
+
+Spearman correlation of the full 33-judge ranking with V0: V1 1.00 [0.99, 1.00], V2 1.00 [0.99, 1.00],
+V3 0.95 [0.86, 0.96].
+
+- Dropping the same-answer pairs and balancing the coherence cells leaves the ranking as it is. No
+  judge moves by more than two places in V1 or V2, and accuracies move by at most two points.
+- The reason is visible in Finding 5: almost every judge loses a similar amount when gold is the less
+  coherent response, and the two cells are close to balanced in the data (175 vs 142), so the confound
+  shifts everyone together. It affects what the absolute numbers mean, not the order.
+- V3 moves more (claude-3-5-sonnet #3 to #9), but its rank interval is 3 to 17. Not a result.
+- Separate from the audit question: positions 2 to 9 of the official ranking have overlapping rank
+  intervals (roughly 2 to 9 each). On 350 pairs the benchmark separates o1-preview from the rest and
+  the top group from the bottom, but cannot order the judges inside the 59 to 66% band. For example
+  Skywork-Reward-Gemma-2-27B minus o1-mini is -1 point [-7, +5].
+
+So the claim that survives is narrower than "the leaderboard is an artifact". On the gpt split, part
+of the accuracy of most judges is credit for preferring the cleaner text, and the 24 same-answer pairs
+carry no correctness signal, but neither changes which judge looks better.
+
 ## Not done
 
 - livecodebench pairs; full read of the 16 math pairs
